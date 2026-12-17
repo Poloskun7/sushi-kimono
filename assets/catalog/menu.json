@@ -1,0 +1,3063 @@
+[
+  {
+    "id": "8f645fc7-1e53-4c82-b5bf-b17ae764977e",
+    "name": "Fujiyama Set",
+    "localizedNames": {
+      "ru": "Сет Фудзияма",
+      "hy": "Ֆուձիյամա սեթ"
+    },
+    "category": "set",
+    "priceAmd": 10500,
+    "imageAsset": "assets/images/8f645fc7-1e53-4c82-b5bf-b17ae764977e.webp",
+    "sourceUrl": "https://kimono.am/menu/8f645fc7-1e53-4c82-b5bf-b17ae764977e",
+    "weightGrams": 900
+  },
+  {
+    "id": "40329ba9-9906-416c-9719-da8fcba11006",
+    "name": "Maki Set No. 2",
+    "localizedNames": {
+      "ru": "Маки сет №2",
+      "hy": "Մակի սեթ №2"
+    },
+    "category": "set",
+    "priceAmd": 12500,
+    "imageAsset": "assets/images/40329ba9-9906-416c-9719-da8fcba11006.webp",
+    "sourceUrl": "https://kimono.am/menu/40329ba9-9906-416c-9719-da8fcba11006",
+    "weightGrams": 1000
+  },
+  {
+    "id": "49162e07-e994-4fd1-b68d-932aca450c0a",
+    "name": "Smile Set",
+    "localizedNames": {
+      "ru": "Смайл сет",
+      "hy": "Սմայլ սեթ"
+    },
+    "category": "set",
+    "priceAmd": 12000,
+    "imageAsset": "assets/images/49162e07-e994-4fd1-b68d-932aca450c0a.webp",
+    "sourceUrl": "https://kimono.am/menu/49162e07-e994-4fd1-b68d-932aca450c0a",
+    "weightGrams": 1160
+  },
+  {
+    "id": "931b5c25-d026-4d2c-bfd5-10c6277e0c2c",
+    "name": "Salmon Set",
+    "localizedNames": {
+      "ru": "Сет с лососем",
+      "hy": "Սաղմոնի սեթ"
+    },
+    "category": "set",
+    "priceAmd": 14000,
+    "imageAsset": "assets/images/931b5c25-d026-4d2c-bfd5-10c6277e0c2c.webp",
+    "sourceUrl": "https://kimono.am/menu/931b5c25-d026-4d2c-bfd5-10c6277e0c2c",
+    "weightGrams": 1000
+  },
+  {
+    "id": "88c83bc7-d4b4-48b3-87dc-e107cf8fd331",
+    "name": "Set No. 3",
+    "localizedNames": {
+      "ru": "Сет №3",
+      "hy": "Սեթ №3"
+    },
+    "category": "set",
+    "priceAmd": 14000,
+    "imageAsset": "assets/images/88c83bc7-d4b4-48b3-87dc-e107cf8fd331.webp",
+    "sourceUrl": "https://kimono.am/menu/88c83bc7-d4b4-48b3-87dc-e107cf8fd331",
+    "weightGrams": 1600
+  },
+  {
+    "id": "a2478607-75e9-48b1-8bb4-28b5f5d22708",
+    "name": "Mix Set",
+    "localizedNames": {
+      "ru": "Микс сет",
+      "hy": "Միքս սեթ"
+    },
+    "category": "set",
+    "priceAmd": 16500,
+    "imageAsset": "assets/images/a2478607-75e9-48b1-8bb4-28b5f5d22708.webp",
+    "sourceUrl": "https://kimono.am/menu/a2478607-75e9-48b1-8bb4-28b5f5d22708",
+    "weightGrams": 2030
+  },
+  {
+    "id": "9867d55d-eb96-48d4-bba4-bc148b85c8c7",
+    "name": "Sushi Set",
+    "localizedNames": {
+      "ru": "Суши сет",
+      "hy": "Սուշի սեթ"
+    },
+    "category": "set",
+    "priceAmd": 10500,
+    "imageAsset": "assets/images/9867d55d-eb96-48d4-bba4-bc148b85c8c7.webp",
+    "sourceUrl": "https://kimono.am/menu/9867d55d-eb96-48d4-bba4-bc148b85c8c7",
+    "weightGrams": 500
+  },
+  {
+    "id": "f5926607-511d-4f1e-bf3a-d462ab9b536d",
+    "name": "Set No. 4",
+    "localizedNames": {
+      "ru": "Сет №4",
+      "hy": "Սեթ №4"
+    },
+    "category": "set",
+    "priceAmd": 11500,
+    "imageAsset": "assets/images/f5926607-511d-4f1e-bf3a-d462ab9b536d.webp",
+    "sourceUrl": "https://kimono.am/menu/f5926607-511d-4f1e-bf3a-d462ab9b536d",
+    "weightGrams": 1200
+  },
+  {
+    "id": "b1bd96b3-46cb-4774-a1df-1913c1694163",
+    "name": "Kimono Set",
+    "localizedNames": {
+      "ru": "Сет Кимоно",
+      "hy": "Կիմոնո սեթ"
+    },
+    "category": "set",
+    "priceAmd": 8000,
+    "imageAsset": "assets/images/b1bd96b3-46cb-4774-a1df-1913c1694163.webp",
+    "sourceUrl": "https://kimono.am/menu/b1bd96b3-46cb-4774-a1df-1913c1694163",
+    "weightGrams": 800
+  },
+  {
+    "id": "fa405965-24a8-4a1e-986c-2a65ca0b7636",
+    "name": "Set No. 1",
+    "localizedNames": {
+      "ru": "Сет №1",
+      "hy": "Սեթ №1"
+    },
+    "category": "set",
+    "priceAmd": 11000,
+    "imageAsset": "assets/images/fa405965-24a8-4a1e-986c-2a65ca0b7636.webp",
+    "sourceUrl": "https://kimono.am/menu/fa405965-24a8-4a1e-986c-2a65ca0b7636",
+    "weightGrams": 1000
+  },
+  {
+    "id": "5e10359e-ebac-4347-b16d-5233eabbc4eb",
+    "name": "Top Set",
+    "localizedNames": {
+      "ru": "Топ сет",
+      "hy": "Թոփ սեթ"
+    },
+    "category": "set",
+    "priceAmd": 13500,
+    "imageAsset": "assets/images/5e10359e-ebac-4347-b16d-5233eabbc4eb.webp",
+    "sourceUrl": "https://kimono.am/menu/5e10359e-ebac-4347-b16d-5233eabbc4eb",
+    "weightGrams": 1400
+  },
+  {
+    "id": "08ba584e-7f85-4aec-a1ce-fdc0bb2c9c08",
+    "name": "Unagi Set",
+    "localizedNames": {
+      "ru": "Сет Унаги",
+      "hy": "Ունագի սեթ"
+    },
+    "category": "set",
+    "priceAmd": 16000,
+    "imageAsset": "assets/images/08ba584e-7f85-4aec-a1ce-fdc0bb2c9c08.webp",
+    "sourceUrl": "https://kimono.am/menu/08ba584e-7f85-4aec-a1ce-fdc0bb2c9c08",
+    "weightGrams": 1000
+  },
+  {
+    "id": "18b0b2c6-be1c-47c2-ae93-5abc2c52abe4",
+    "name": "Philadelphia Set",
+    "localizedNames": {
+      "ru": "Филадельфия сет",
+      "hy": "Ֆիլադելֆիա սեթ"
+    },
+    "category": "set",
+    "priceAmd": 14000,
+    "imageAsset": "assets/images/18b0b2c6-be1c-47c2-ae93-5abc2c52abe4.webp",
+    "sourceUrl": "https://kimono.am/menu/18b0b2c6-be1c-47c2-ae93-5abc2c52abe4",
+    "weightGrams": 1200
+  },
+  {
+    "id": "290593eb-56de-4762-9b67-7514f99f743e",
+    "name": "Royal Set",
+    "localizedNames": {
+      "ru": "Роял сет",
+      "hy": "Ռոյալ սեթ"
+    },
+    "category": "set",
+    "priceAmd": 14000,
+    "imageAsset": "assets/images/290593eb-56de-4762-9b67-7514f99f743e.webp",
+    "sourceUrl": "https://kimono.am/menu/290593eb-56de-4762-9b67-7514f99f743e",
+    "weightGrams": 1000
+  },
+  {
+    "id": "77759fb6-378c-47bf-a496-86c90b945bc7",
+    "name": "Ebi Set",
+    "localizedNames": {
+      "ru": "Сет Эби",
+      "hy": "Էբի սեթ"
+    },
+    "category": "set",
+    "priceAmd": 15000,
+    "imageAsset": "assets/images/77759fb6-378c-47bf-a496-86c90b945bc7.webp",
+    "sourceUrl": "https://kimono.am/menu/77759fb6-378c-47bf-a496-86c90b945bc7",
+    "weightGrams": 1000
+  },
+  {
+    "id": "2c240c7a-5516-4b0e-ba28-14fc86daa810",
+    "name": "Light Set",
+    "localizedNames": {
+      "ru": "Лайт сет",
+      "hy": "Լայթ սեթ"
+    },
+    "category": "set",
+    "priceAmd": 9900,
+    "imageAsset": "assets/images/2c240c7a-5516-4b0e-ba28-14fc86daa810.webp",
+    "sourceUrl": "https://kimono.am/menu/2c240c7a-5516-4b0e-ba28-14fc86daa810",
+    "weightGrams": 900
+  },
+  {
+    "id": "a070288c-2cf0-4e0b-ad1b-34dde67453b4",
+    "name": "Set No. 6",
+    "localizedNames": {
+      "ru": "Сет №6",
+      "hy": "Սեթ №6"
+    },
+    "category": "set",
+    "priceAmd": 11000,
+    "imageAsset": "assets/images/a070288c-2cf0-4e0b-ad1b-34dde67453b4.webp",
+    "sourceUrl": "https://kimono.am/menu/a070288c-2cf0-4e0b-ad1b-34dde67453b4",
+    "weightGrams": 1000
+  },
+  {
+    "id": "faafc959-7f46-4020-a7c4-813785a30acb",
+    "name": "Samurai Set",
+    "localizedNames": {
+      "ru": "Самурай сет",
+      "hy": "Սամուրայ սեթ"
+    },
+    "category": "set",
+    "priceAmd": 17500,
+    "imageAsset": "assets/images/faafc959-7f46-4020-a7c4-813785a30acb.webp",
+    "sourceUrl": "https://kimono.am/menu/faafc959-7f46-4020-a7c4-813785a30acb",
+    "weightGrams": 2000
+  },
+  {
+    "id": "79eb6f6c-80e7-417d-9d5f-448ebd2a8cef",
+    "name": "Set No. 7",
+    "localizedNames": {
+      "ru": "Сет №7",
+      "hy": "Սեթ №7"
+    },
+    "category": "set",
+    "priceAmd": 12900,
+    "imageAsset": "assets/images/79eb6f6c-80e7-417d-9d5f-448ebd2a8cef.webp",
+    "sourceUrl": "https://kimono.am/menu/79eb6f6c-80e7-417d-9d5f-448ebd2a8cef",
+    "weightGrams": 1300
+  },
+  {
+    "id": "fc0dcd5d-69fa-4ce9-a2c9-9f34aafe26d4",
+    "name": "Set No. 8",
+    "localizedNames": {
+      "ru": "Сет №8",
+      "hy": "Սեթ №8"
+    },
+    "category": "set",
+    "priceAmd": 9900,
+    "imageAsset": "assets/images/fc0dcd5d-69fa-4ce9-a2c9-9f34aafe26d4.webp",
+    "sourceUrl": "https://kimono.am/menu/fc0dcd5d-69fa-4ce9-a2c9-9f34aafe26d4",
+    "weightGrams": 800
+  },
+  {
+    "id": "fd2e2b2d-a0f4-4835-8f40-c882606537c7",
+    "name": "Tuna Set",
+    "localizedNames": {
+      "ru": "Сет с тунцом",
+      "hy": "Թունա սեթ"
+    },
+    "category": "set",
+    "priceAmd": 15000,
+    "imageAsset": "assets/images/fd2e2b2d-a0f4-4835-8f40-c882606537c7.webp",
+    "sourceUrl": "https://kimono.am/menu/fd2e2b2d-a0f4-4835-8f40-c882606537c7",
+    "weightGrams": 1000
+  },
+  {
+    "id": "2d168fca-a00f-4c15-b8bd-21c7cf9f93c6",
+    "name": "Set No. 9",
+    "localizedNames": {
+      "ru": "Сет №9",
+      "hy": "Սեթ №9"
+    },
+    "category": "set",
+    "priceAmd": 19900,
+    "imageAsset": "assets/images/2d168fca-a00f-4c15-b8bd-21c7cf9f93c6.webp",
+    "sourceUrl": "https://kimono.am/menu/2d168fca-a00f-4c15-b8bd-21c7cf9f93c6",
+    "weightGrams": 2000
+  },
+  {
+    "id": "0add2992-15a3-4b7c-b0aa-8acad1750056",
+    "name": "Big Set",
+    "localizedNames": {
+      "ru": "Биг сет",
+      "hy": "Բիգ սեթ"
+    },
+    "category": "set",
+    "priceAmd": 16800,
+    "imageAsset": "assets/images/0add2992-15a3-4b7c-b0aa-8acad1750056.webp",
+    "sourceUrl": "https://kimono.am/menu/0add2992-15a3-4b7c-b0aa-8acad1750056",
+    "weightGrams": 2100
+  },
+  {
+    "id": "267008d9-5431-44ed-a979-ed5d2c67d851",
+    "name": "Grand Set",
+    "localizedNames": {
+      "ru": "Гранд сет",
+      "hy": "Գրանդ սեթ"
+    },
+    "category": "set",
+    "priceAmd": 50000,
+    "imageAsset": "assets/images/267008d9-5431-44ed-a979-ed5d2c67d851.webp",
+    "sourceUrl": "https://kimono.am/menu/267008d9-5431-44ed-a979-ed5d2c67d851",
+    "weightGrams": 3800
+  },
+  {
+    "id": "7942f3b9-47e0-4570-8567-ddae3aa172d2",
+    "name": "Okinawa Set",
+    "localizedNames": {
+      "ru": "Сет Окинава",
+      "hy": "Օկինավա սեթ"
+    },
+    "category": "set",
+    "priceAmd": 22000,
+    "imageAsset": "assets/images/7942f3b9-47e0-4570-8567-ddae3aa172d2.webp",
+    "sourceUrl": "https://kimono.am/menu/7942f3b9-47e0-4570-8567-ddae3aa172d2",
+    "weightGrams": 2300
+  },
+  {
+    "id": "044c24f4-f1d5-4a2a-aeda-5cf926cda565",
+    "name": "Premium Set",
+    "localizedNames": {
+      "ru": "Премиум сет",
+      "hy": "Սեթ Պրեմիում"
+    },
+    "category": "set",
+    "priceAmd": 14500,
+    "imageAsset": "assets/images/044c24f4-f1d5-4a2a-aeda-5cf926cda565.webp",
+    "sourceUrl": "https://kimono.am/menu/044c24f4-f1d5-4a2a-aeda-5cf926cda565",
+    "weightGrams": 1200
+  },
+  {
+    "id": "a5300784-0aae-4087-954e-0e78c6d6892d",
+    "name": "Gold Set",
+    "localizedNames": {
+      "ru": "Голд сет",
+      "hy": "Գոլդ սեթ"
+    },
+    "category": "set",
+    "priceAmd": 22000,
+    "imageAsset": "assets/images/a5300784-0aae-4087-954e-0e78c6d6892d.webp",
+    "sourceUrl": "https://kimono.am/menu/a5300784-0aae-4087-954e-0e78c6d6892d",
+    "weightGrams": 2300
+  },
+  {
+    "id": "ae890747-2682-4d24-accc-18167b42437f",
+    "name": "Beijing Set",
+    "localizedNames": {
+      "ru": "Пекин сет",
+      "hy": "Պեկին սեթ"
+    },
+    "category": "set",
+    "priceAmd": 17500,
+    "imageAsset": "assets/images/ae890747-2682-4d24-accc-18167b42437f.webp",
+    "sourceUrl": "https://kimono.am/menu/ae890747-2682-4d24-accc-18167b42437f",
+    "weightGrams": 2000
+  },
+  {
+    "id": "00112070-3516-4223-9512-14dd084249de",
+    "name": "Sake Maki",
+    "localizedNames": {
+      "ru": "Сяке маки",
+      "hy": "Սյակե մակի"
+    },
+    "category": "roll",
+    "priceAmd": 2300,
+    "imageAsset": "assets/images/00112070-3516-4223-9512-14dd084249de.webp",
+    "sourceUrl": "https://kimono.am/menu/00112070-3516-4223-9512-14dd084249de",
+    "weightGrams": 130,
+    "piecesCount": 8
+  },
+  {
+    "id": "34aa9a02-55f0-452f-af9c-e5f110949010",
+    "name": "Bonito",
+    "localizedNames": {
+      "ru": "Бонито",
+      "hy": "Բոնիտո"
+    },
+    "category": "roll",
+    "priceAmd": 3400,
+    "imageAsset": "assets/images/34aa9a02-55f0-452f-af9c-e5f110949010.webp",
+    "sourceUrl": "https://kimono.am/menu/34aa9a02-55f0-452f-af9c-e5f110949010",
+    "weightGrams": 240,
+    "piecesCount": 8
+  },
+  {
+    "id": "1ede15f2-0076-44cd-b145-9ad82448c7f9",
+    "name": "Zuko",
+    "localizedNames": {
+      "ru": "Зуко",
+      "hy": "Ձուկո"
+    },
+    "category": "roll",
+    "priceAmd": 4500,
+    "imageAsset": "assets/images/1ede15f2-0076-44cd-b145-9ad82448c7f9.webp",
+    "sourceUrl": "https://kimono.am/menu/1ede15f2-0076-44cd-b145-9ad82448c7f9",
+    "weightGrams": 280,
+    "piecesCount": 8
+  },
+  {
+    "id": "5547852f-e1a1-4749-aace-a2de95d8fc91",
+    "name": "Banzai",
+    "localizedNames": {
+      "ru": "Банзай",
+      "hy": "Բանզայ"
+    },
+    "category": "roll",
+    "priceAmd": 3400,
+    "imageAsset": "assets/images/5547852f-e1a1-4749-aace-a2de95d8fc91.webp",
+    "sourceUrl": "https://kimono.am/menu/5547852f-e1a1-4749-aace-a2de95d8fc91",
+    "weightGrams": 230,
+    "piecesCount": 8
+  },
+  {
+    "id": "59ddb8f8-607a-4d14-ba49-6e716cda6512",
+    "name": "Chuka Roll",
+    "localizedNames": {
+      "ru": "Чука ролл",
+      "hy": "Չուկա ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 4000,
+    "imageAsset": "assets/images/59ddb8f8-607a-4d14-ba49-6e716cda6512.webp",
+    "sourceUrl": "https://kimono.am/menu/59ddb8f8-607a-4d14-ba49-6e716cda6512",
+    "weightGrams": 320,
+    "piecesCount": 8
+  },
+  {
+    "id": "80be8d7e-e57e-4246-9b71-bedaf7a18018",
+    "name": "Canada",
+    "localizedNames": {
+      "ru": "Канада",
+      "hy": "Կանադա"
+    },
+    "category": "roll",
+    "priceAmd": 4200,
+    "imageAsset": "assets/images/80be8d7e-e57e-4246-9b71-bedaf7a18018.webp",
+    "sourceUrl": "https://kimono.am/menu/80be8d7e-e57e-4246-9b71-bedaf7a18018",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "84a9ea8f-caf3-403e-ab28-f0e1cec3b282",
+    "name": "Fried California",
+    "localizedNames": {
+      "ru": "Жареная Калифорния",
+      "hy": "Տապակած Կալիֆորնիա"
+    },
+    "category": "roll",
+    "priceAmd": 3900,
+    "imageAsset": "assets/images/84a9ea8f-caf3-403e-ab28-f0e1cec3b282.webp",
+    "sourceUrl": "https://kimono.am/menu/84a9ea8f-caf3-403e-ab28-f0e1cec3b282",
+    "weightGrams": 270,
+    "piecesCount": 8
+  },
+  {
+    "id": "990ef482-8106-4a15-8708-6b8c73055313",
+    "name": "Izumi",
+    "localizedNames": {
+      "ru": "Изуми",
+      "hy": "Իզումի"
+    },
+    "category": "roll",
+    "priceAmd": 3950,
+    "imageAsset": "assets/images/990ef482-8106-4a15-8708-6b8c73055313.webp",
+    "sourceUrl": "https://kimono.am/menu/990ef482-8106-4a15-8708-6b8c73055313",
+    "weightGrams": 280,
+    "piecesCount": 8
+  },
+  {
+    "id": "d843255d-d58e-4c64-8c72-d46912c2fc17",
+    "name": "Spicy Crab Roll",
+    "localizedNames": {
+      "ru": "Спайси ролл с крабом",
+      "hy": "Կծու ծովախեցգետնով ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 2100,
+    "imageAsset": "assets/images/d843255d-d58e-4c64-8c72-d46912c2fc17.webp",
+    "sourceUrl": "https://kimono.am/menu/d843255d-d58e-4c64-8c72-d46912c2fc17",
+    "weightGrams": 135,
+    "piecesCount": 8
+  },
+  {
+    "id": "e68791b0-623e-4e25-ac97-4234ff7cfd5c",
+    "name": "California Salmon",
+    "localizedNames": {
+      "ru": "Калифорния с лососем",
+      "hy": "Կալիֆորնիա սաղմոնով"
+    },
+    "category": "roll",
+    "priceAmd": 3800,
+    "imageAsset": "assets/images/e68791b0-623e-4e25-ac97-4234ff7cfd5c.webp",
+    "sourceUrl": "https://kimono.am/menu/e68791b0-623e-4e25-ac97-4234ff7cfd5c",
+    "weightGrams": 260,
+    "piecesCount": 8
+  },
+  {
+    "id": "eb763e7c-7c30-4fc6-9eb8-8f48b1bd4cb3",
+    "name": "Avocado Roll",
+    "localizedNames": {
+      "ru": "Ролл с авокадо",
+      "hy": "Ավոկադոյով ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 3800,
+    "imageAsset": "assets/images/eb763e7c-7c30-4fc6-9eb8-8f48b1bd4cb3.webp",
+    "sourceUrl": "https://kimono.am/menu/eb763e7c-7c30-4fc6-9eb8-8f48b1bd4cb3",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "eeb8aacf-23a2-4261-84b8-e5e84c07a371",
+    "name": "Philadelphia Luxe",
+    "localizedNames": {
+      "ru": "Филадельфия люкс",
+      "hy": "Ֆիլադելֆիա լյուքս"
+    },
+    "category": "roll",
+    "priceAmd": 4300,
+    "imageAsset": "assets/images/eeb8aacf-23a2-4261-84b8-e5e84c07a371.webp",
+    "sourceUrl": "https://kimono.am/menu/eeb8aacf-23a2-4261-84b8-e5e84c07a371",
+    "weightGrams": 230,
+    "piecesCount": 8
+  },
+  {
+    "id": "f7f981f4-c18f-4f83-b8fb-80b6f29a7c24",
+    "name": "Philadelphia Eel",
+    "localizedNames": {
+      "ru": "Филадельфия с угрём",
+      "hy": "Ֆիլադելֆիա օձաձկով"
+    },
+    "category": "roll",
+    "priceAmd": 4500,
+    "imageAsset": "assets/images/f7f981f4-c18f-4f83-b8fb-80b6f29a7c24.webp",
+    "sourceUrl": "https://kimono.am/menu/f7f981f4-c18f-4f83-b8fb-80b6f29a7c24",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "0acb6bae-d30f-4977-923d-6d6abafbc7e2",
+    "name": "Onigiri Salmon",
+    "localizedNames": {
+      "ru": "Онигири с лососем",
+      "hy": "Օնիգիրի սաղմոնով"
+    },
+    "category": "roll",
+    "priceAmd": 2100,
+    "imageAsset": "assets/images/0acb6bae-d30f-4977-923d-6d6abafbc7e2.webp",
+    "sourceUrl": "https://kimono.am/menu/0acb6bae-d30f-4977-923d-6d6abafbc7e2",
+    "weightGrams": 120,
+    "piecesCount": 1
+  },
+  {
+    "id": "2a9d2412-fa42-407a-84ba-8e8ac2abf459",
+    "name": "Sake Tempura",
+    "localizedNames": {
+      "ru": "Сяке темпура",
+      "hy": "Սյակե տեմպուրա"
+    },
+    "category": "roll",
+    "priceAmd": 3700,
+    "imageAsset": "assets/images/2a9d2412-fa42-407a-84ba-8e8ac2abf459.webp",
+    "sourceUrl": "https://kimono.am/menu/2a9d2412-fa42-407a-84ba-8e8ac2abf459",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "329274f5-f51e-478b-a47e-42ce4d3b2231",
+    "name": "Go",
+    "localizedNames": {
+      "ru": "Го",
+      "hy": "Գո"
+    },
+    "category": "roll",
+    "priceAmd": 3500,
+    "imageAsset": "assets/images/329274f5-f51e-478b-a47e-42ce4d3b2231.webp",
+    "sourceUrl": "https://kimono.am/menu/329274f5-f51e-478b-a47e-42ce4d3b2231",
+    "weightGrams": 260,
+    "piecesCount": 8
+  },
+  {
+    "id": "33f87df4-fbdc-4cb9-a972-86931496c2f0",
+    "name": "Haltek",
+    "localizedNames": {
+      "ru": "Халтек",
+      "hy": "Խալտեկ"
+    },
+    "category": "roll",
+    "priceAmd": 4200,
+    "imageAsset": "assets/images/33f87df4-fbdc-4cb9-a972-86931496c2f0.webp",
+    "sourceUrl": "https://kimono.am/menu/33f87df4-fbdc-4cb9-a972-86931496c2f0",
+    "weightGrams": 230,
+    "piecesCount": 8
+  },
+  {
+    "id": "3b006d14-1063-4373-b20c-415c46f82ac5",
+    "name": "Onigiri Shrimp",
+    "localizedNames": {
+      "ru": "Онигири с креветкой",
+      "hy": "Օնիգիրի մանրաձովախեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 2000,
+    "imageAsset": "assets/images/3b006d14-1063-4373-b20c-415c46f82ac5.webp",
+    "sourceUrl": "https://kimono.am/menu/3b006d14-1063-4373-b20c-415c46f82ac5",
+    "weightGrams": 120,
+    "piecesCount": 1
+  },
+  {
+    "id": "67d1e743-79df-4a6d-b885-b64fe9aa8f04",
+    "name": "Onigiri Crab",
+    "localizedNames": {
+      "ru": "Онигири с крабом",
+      "hy": "Օնիգիրի ծովախեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 1400,
+    "imageAsset": "assets/images/67d1e743-79df-4a6d-b885-b64fe9aa8f04.webp",
+    "sourceUrl": "https://kimono.am/menu/67d1e743-79df-4a6d-b885-b64fe9aa8f04",
+    "weightGrams": 120,
+    "piecesCount": 1
+  },
+  {
+    "id": "6d08002e-a605-4199-ab0d-0760cfde1b43",
+    "name": "Ebi Tempura",
+    "localizedNames": {
+      "ru": "Эби темпура",
+      "hy": "Էբի տեմպուրա"
+    },
+    "category": "roll",
+    "priceAmd": 3500,
+    "imageAsset": "assets/images/6d08002e-a605-4199-ab0d-0760cfde1b43.webp",
+    "sourceUrl": "https://kimono.am/menu/6d08002e-a605-4199-ab0d-0760cfde1b43",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "82618823-3526-4883-a8d2-6c1e7b120603",
+    "name": "Sushi Burger Salmon",
+    "localizedNames": {
+      "ru": "Суши бургер с лососем",
+      "hy": "Սուշի բուրգեր սաղմոնով"
+    },
+    "category": "roll",
+    "priceAmd": 3240,
+    "imageAsset": "assets/images/82618823-3526-4883-a8d2-6c1e7b120603.webp",
+    "sourceUrl": "https://kimono.am/menu/82618823-3526-4883-a8d2-6c1e7b120603",
+    "weightGrams": 340,
+    "piecesCount": 1
+  },
+  {
+    "id": "83a649e7-59bb-47c5-8158-9f9f93671263",
+    "name": "Hituchi",
+    "localizedNames": {
+      "ru": "Хитучи",
+      "hy": "Խիտուշի"
+    },
+    "category": "roll",
+    "priceAmd": 3600,
+    "imageAsset": "assets/images/83a649e7-59bb-47c5-8158-9f9f93671263.webp",
+    "sourceUrl": "https://kimono.am/menu/83a649e7-59bb-47c5-8158-9f9f93671263",
+    "weightGrams": 270,
+    "piecesCount": 8
+  },
+  {
+    "id": "9bed7588-89ee-4ac4-b3fc-6cda924685e5",
+    "name": "Onigiri Tuna",
+    "localizedNames": {
+      "ru": "Онигири с тунцом",
+      "hy": "Օնիգիրի թունայով"
+    },
+    "category": "roll",
+    "priceAmd": 2000,
+    "imageAsset": "assets/images/9bed7588-89ee-4ac4-b3fc-6cda924685e5.webp",
+    "sourceUrl": "https://kimono.am/menu/9bed7588-89ee-4ac4-b3fc-6cda924685e5",
+    "weightGrams": 120,
+    "piecesCount": 1
+  },
+  {
+    "id": "e339cc32-b32f-4a35-bd76-1e31868ab28f",
+    "name": "Kappa Maki",
+    "localizedNames": {
+      "ru": "Каппа маки",
+      "hy": "Կապպա մակի"
+    },
+    "category": "roll",
+    "priceAmd": 1600,
+    "imageAsset": "assets/images/e339cc32-b32f-4a35-bd76-1e31868ab28f.webp",
+    "sourceUrl": "https://kimono.am/menu/e339cc32-b32f-4a35-bd76-1e31868ab28f",
+    "weightGrams": 130,
+    "piecesCount": 8
+  },
+  {
+    "id": "f5a91d0b-91d7-4fce-ac3a-8b343b7c162a",
+    "name": "Spicy Tempura",
+    "localizedNames": {
+      "ru": "Спайси темпура",
+      "hy": "Սպայսի տեմպուրա"
+    },
+    "category": "roll",
+    "priceAmd": 3400,
+    "imageAsset": "assets/images/f5a91d0b-91d7-4fce-ac3a-8b343b7c162a.webp",
+    "sourceUrl": "https://kimono.am/menu/f5a91d0b-91d7-4fce-ac3a-8b343b7c162a",
+    "weightGrams": 260,
+    "piecesCount": 8
+  },
+  {
+    "id": "fc605577-0085-4194-9d15-1f12ab7752a3",
+    "name": "Sushi Burger Eel",
+    "localizedNames": {
+      "ru": "Суши бургер с угрём",
+      "hy": "Սուշի բուրգեր օձաձկով"
+    },
+    "category": "roll",
+    "priceAmd": 3600,
+    "imageAsset": "assets/images/fc605577-0085-4194-9d15-1f12ab7752a3.webp",
+    "sourceUrl": "https://kimono.am/menu/fc605577-0085-4194-9d15-1f12ab7752a3",
+    "weightGrams": 340,
+    "piecesCount": 1
+  },
+  {
+    "id": "0436663b-4991-4285-a61f-eeed6cfc12f9",
+    "name": "Onigiri Eel",
+    "localizedNames": {
+      "ru": "Онигири с угрём",
+      "hy": "Օնիգիրի օձաձկով"
+    },
+    "category": "roll",
+    "priceAmd": 2000,
+    "imageAsset": "assets/images/0436663b-4991-4285-a61f-eeed6cfc12f9.webp",
+    "sourceUrl": "https://kimono.am/menu/0436663b-4991-4285-a61f-eeed6cfc12f9",
+    "weightGrams": 120,
+    "piecesCount": 1
+  },
+  {
+    "id": "0a20b6bb-09c6-4b88-8f17-3fc1c8288cbb",
+    "name": "Philadelphia",
+    "localizedNames": {
+      "ru": "Филадельфия",
+      "hy": "Ֆիլադելֆիա"
+    },
+    "category": "roll",
+    "priceAmd": 4300,
+    "imageAsset": "assets/images/0a20b6bb-09c6-4b88-8f17-3fc1c8288cbb.webp",
+    "sourceUrl": "https://kimono.am/menu/0a20b6bb-09c6-4b88-8f17-3fc1c8288cbb",
+    "weightGrams": 240,
+    "piecesCount": 8
+  },
+  {
+    "id": "0c622db7-bc82-4337-ae0c-2ebf7f171bc9",
+    "name": "Chicken Cheese",
+    "localizedNames": {
+      "ru": "Чикен чиз",
+      "hy": "Չիքեն Չիզ"
+    },
+    "category": "roll",
+    "priceAmd": 2800,
+    "imageAsset": "assets/images/0c622db7-bc82-4337-ae0c-2ebf7f171bc9.webp",
+    "sourceUrl": "https://kimono.am/menu/0c622db7-bc82-4337-ae0c-2ebf7f171bc9",
+    "weightGrams": 240,
+    "piecesCount": 8
+  },
+  {
+    "id": "2d1e785d-7840-4c4f-80ca-894bcbca14af",
+    "name": "Unagi Maki",
+    "localizedNames": {
+      "ru": "Унаги маки",
+      "hy": "Ունագի մակի"
+    },
+    "category": "roll",
+    "priceAmd": 2400,
+    "imageAsset": "assets/images/2d1e785d-7840-4c4f-80ca-894bcbca14af.webp",
+    "sourceUrl": "https://kimono.am/menu/2d1e785d-7840-4c4f-80ca-894bcbca14af",
+    "weightGrams": 135,
+    "piecesCount": 8
+  },
+  {
+    "id": "673f8d3f-1b6f-4eed-ad89-c2232d464fce",
+    "name": "Onigiri Tempura Crab",
+    "localizedNames": {
+      "ru": "Онигири темпура с крабом",
+      "hy": "Օնիգիրի տեմպուրա խեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 1500,
+    "imageAsset": "assets/images/673f8d3f-1b6f-4eed-ad89-c2232d464fce.webp",
+    "sourceUrl": "https://kimono.am/menu/673f8d3f-1b6f-4eed-ad89-c2232d464fce",
+    "weightGrams": 150,
+    "piecesCount": 1
+  },
+  {
+    "id": "81a80027-f59e-4232-a24d-30242f87476b",
+    "name": "Kung Fu",
+    "localizedNames": {
+      "ru": "Кунг-фу",
+      "hy": "Կունգ ֆու"
+    },
+    "category": "roll",
+    "priceAmd": 4000,
+    "imageAsset": "assets/images/81a80027-f59e-4232-a24d-30242f87476b.webp",
+    "sourceUrl": "https://kimono.am/menu/81a80027-f59e-4232-a24d-30242f87476b",
+    "weightGrams": 280,
+    "piecesCount": 8
+  },
+  {
+    "id": "935dd51e-d9de-49b5-ad1a-ea89d2be0bb4",
+    "name": "Onigiri Tempura Eel",
+    "localizedNames": {
+      "ru": "Онигири темпура с угрём",
+      "hy": "Օնիգիրի տեմպուրա օձաձկով"
+    },
+    "category": "roll",
+    "priceAmd": 2300,
+    "imageAsset": "assets/images/935dd51e-d9de-49b5-ad1a-ea89d2be0bb4.webp",
+    "sourceUrl": "https://kimono.am/menu/935dd51e-d9de-49b5-ad1a-ea89d2be0bb4",
+    "weightGrams": 150,
+    "piecesCount": 1
+  },
+  {
+    "id": "995b2821-3a2c-412d-8871-e6829416cbca",
+    "name": "Dragon",
+    "localizedNames": {
+      "ru": "Дракон",
+      "hy": "Դրակոն"
+    },
+    "category": "roll",
+    "priceAmd": 8000,
+    "imageAsset": "assets/images/995b2821-3a2c-412d-8871-e6829416cbca.webp",
+    "sourceUrl": "https://kimono.am/menu/995b2821-3a2c-412d-8871-e6829416cbca",
+    "weightGrams": 320,
+    "piecesCount": 8
+  },
+  {
+    "id": "aa447f71-b947-436f-8deb-555667f26af0",
+    "name": "Onigiri Tempura Tuna",
+    "localizedNames": {
+      "ru": "Онигири темпура с тунцом",
+      "hy": "Օնիգիրի տեմպուրա թունայով"
+    },
+    "category": "roll",
+    "priceAmd": 2300,
+    "imageAsset": "assets/images/aa447f71-b947-436f-8deb-555667f26af0.webp",
+    "sourceUrl": "https://kimono.am/menu/aa447f71-b947-436f-8deb-555667f26af0",
+    "weightGrams": 150,
+    "piecesCount": 1
+  },
+  {
+    "id": "cddc95c2-b4be-4b77-a2a4-271b2af0c784",
+    "name": "Onigiri Tempura Salmon",
+    "localizedNames": {
+      "ru": "Онигири темпура с лососем",
+      "hy": "Օնիգիրի տեմպուրա սաղմոնով"
+    },
+    "category": "roll",
+    "priceAmd": 2000,
+    "imageAsset": "assets/images/cddc95c2-b4be-4b77-a2a4-271b2af0c784.webp",
+    "sourceUrl": "https://kimono.am/menu/cddc95c2-b4be-4b77-a2a4-271b2af0c784",
+    "weightGrams": 150,
+    "piecesCount": 1
+  },
+  {
+    "id": "e1458903-84b1-4448-8408-b6bbc3da13b8",
+    "name": "Onigiri Tempura Shrimp",
+    "localizedNames": {
+      "ru": "Онигири темпура с креветкой",
+      "hy": "Օնիգիրի տեմպուրա մանրաձովախեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 2100,
+    "imageAsset": "assets/images/e1458903-84b1-4448-8408-b6bbc3da13b8.webp",
+    "sourceUrl": "https://kimono.am/menu/e1458903-84b1-4448-8408-b6bbc3da13b8",
+    "weightGrams": 150,
+    "piecesCount": 1
+  },
+  {
+    "id": "e492e215-3f03-4df2-a981-9f89fab8fa3b",
+    "name": "Kunsei",
+    "localizedNames": {
+      "ru": "Кунсей",
+      "hy": "Կունսեյ"
+    },
+    "category": "roll",
+    "priceAmd": 3300,
+    "imageAsset": "assets/images/e492e215-3f03-4df2-a981-9f89fab8fa3b.webp",
+    "sourceUrl": "https://kimono.am/menu/e492e215-3f03-4df2-a981-9f89fab8fa3b",
+    "weightGrams": 260,
+    "piecesCount": 8
+  },
+  {
+    "id": "311404f0-1eae-462a-9715-f31eba7e1976",
+    "name": "California Crab",
+    "localizedNames": {
+      "ru": "Калифорния с крабом",
+      "hy": "Կալիֆորնիա ծովախեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 3800,
+    "imageAsset": "assets/images/311404f0-1eae-462a-9715-f31eba7e1976.webp",
+    "sourceUrl": "https://kimono.am/menu/311404f0-1eae-462a-9715-f31eba7e1976",
+    "weightGrams": 240,
+    "piecesCount": 8
+  },
+  {
+    "id": "5c38dcb2-0620-419f-bc79-00ee9323d4a6",
+    "name": "Maguro Maki",
+    "localizedNames": {
+      "ru": "Магуро маки",
+      "hy": "Մագուրո մակի"
+    },
+    "category": "roll",
+    "priceAmd": 2400,
+    "imageAsset": "assets/images/5c38dcb2-0620-419f-bc79-00ee9323d4a6.webp",
+    "sourceUrl": "https://kimono.am/menu/5c38dcb2-0620-419f-bc79-00ee9323d4a6",
+    "weightGrams": 130,
+    "piecesCount": 8
+  },
+  {
+    "id": "3c5c295e-fe72-4c51-b5ca-4c0519ca8499",
+    "name": "Kimono Luxe",
+    "localizedNames": {
+      "ru": "Кимоно люкс",
+      "hy": "Կիմոնո լյուքս"
+    },
+    "category": "roll",
+    "priceAmd": 6500,
+    "imageAsset": "assets/images/3c5c295e-fe72-4c51-b5ca-4c0519ca8499.webp",
+    "sourceUrl": "https://kimono.am/menu/3c5c295e-fe72-4c51-b5ca-4c0519ca8499",
+    "weightGrams": 300,
+    "piecesCount": 10
+  },
+  {
+    "id": "d9f3ade8-1852-46a7-8d97-2f845d4c2547",
+    "name": "Avocado Maki",
+    "localizedNames": {
+      "ru": "Маки с авокадо",
+      "hy": "Ավոկադոյով մակի"
+    },
+    "category": "roll",
+    "priceAmd": 1850,
+    "imageAsset": "assets/images/d9f3ade8-1852-46a7-8d97-2f845d4c2547.webp",
+    "sourceUrl": "https://kimono.am/menu/d9f3ade8-1852-46a7-8d97-2f845d4c2547",
+    "weightGrams": 130,
+    "piecesCount": 8
+  },
+  {
+    "id": "0429c6bd-368a-4d76-8881-38d18ec8c49a",
+    "name": "Fuji",
+    "localizedNames": {
+      "ru": "Фудзи",
+      "hy": "Ֆուձի"
+    },
+    "category": "roll",
+    "priceAmd": 4500,
+    "imageAsset": "assets/images/0429c6bd-368a-4d76-8881-38d18ec8c49a.webp",
+    "sourceUrl": "https://kimono.am/menu/0429c6bd-368a-4d76-8881-38d18ec8c49a",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "1a68ed8b-347e-43b7-8734-4d1c7a61583c",
+    "name": "Tokyo",
+    "localizedNames": {
+      "ru": "Токио",
+      "hy": "Տոկիո"
+    },
+    "category": "roll",
+    "priceAmd": 3100,
+    "imageAsset": "assets/images/1a68ed8b-347e-43b7-8734-4d1c7a61583c.webp",
+    "sourceUrl": "https://kimono.am/menu/1a68ed8b-347e-43b7-8734-4d1c7a61583c",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "3e506913-7983-47ab-a66c-d45f5b453862",
+    "name": "Baked Philadelphia",
+    "localizedNames": {
+      "ru": "Запечённая Филадельфия",
+      "hy": "Տապակած Ֆիլադելֆիա"
+    },
+    "category": "roll",
+    "priceAmd": 4000,
+    "imageAsset": "assets/images/3e506913-7983-47ab-a66c-d45f5b453862.webp",
+    "sourceUrl": "https://kimono.am/menu/3e506913-7983-47ab-a66c-d45f5b453862",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "4fc8a113-4b2d-40e6-990c-61da94efbc09",
+    "name": "Ebi Roll",
+    "localizedNames": {
+      "ru": "Эби ролл",
+      "hy": "Էբի ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 4300,
+    "imageAsset": "assets/images/4fc8a113-4b2d-40e6-990c-61da94efbc09.webp",
+    "sourceUrl": "https://kimono.am/menu/4fc8a113-4b2d-40e6-990c-61da94efbc09",
+    "weightGrams": 290,
+    "piecesCount": 8
+  },
+  {
+    "id": "6a511866-0fd8-4a2c-a80b-c7edd4a306fb",
+    "name": "Daikon Maki",
+    "localizedNames": {
+      "ru": "Дайкон маки",
+      "hy": "Դայկոն մակի"
+    },
+    "category": "roll",
+    "priceAmd": 1400,
+    "imageAsset": "assets/images/6a511866-0fd8-4a2c-a80b-c7edd4a306fb.webp",
+    "sourceUrl": "https://kimono.am/menu/6a511866-0fd8-4a2c-a80b-c7edd4a306fb",
+    "weightGrams": 140,
+    "piecesCount": 8
+  },
+  {
+    "id": "745d7a86-c730-47af-8241-918a3f7fb627",
+    "name": "Sushi Burger Shrimp",
+    "localizedNames": {
+      "ru": "Суши бургер с креветкой",
+      "hy": "Սուշի բուրգեր մանրաձովախեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 3600,
+    "imageAsset": "assets/images/745d7a86-c730-47af-8241-918a3f7fb627.webp",
+    "sourceUrl": "https://kimono.am/menu/745d7a86-c730-47af-8241-918a3f7fb627",
+    "weightGrams": 350,
+    "piecesCount": 1
+  },
+  {
+    "id": "7ac9f3af-fbc8-43d5-bd88-53ff0e2d00f5",
+    "name": "Sandwich Roll Tuna",
+    "localizedNames": {
+      "ru": "Сэндвич ролл с тунцом",
+      "hy": "Սենդվիչ ռոլլ թունայով"
+    },
+    "category": "roll",
+    "priceAmd": 2900,
+    "imageAsset": "assets/images/7ac9f3af-fbc8-43d5-bd88-53ff0e2d00f5.webp",
+    "sourceUrl": "https://kimono.am/menu/7ac9f3af-fbc8-43d5-bd88-53ff0e2d00f5",
+    "weightGrams": 190,
+    "piecesCount": 4
+  },
+  {
+    "id": "9aaf1365-4cc4-4e97-983f-66dae32c33f2",
+    "name": "Sushi Burger Crab",
+    "localizedNames": {
+      "ru": "Суши бургер с крабом",
+      "hy": "Սուշի բուրգեր խեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 3240,
+    "imageAsset": "assets/images/9aaf1365-4cc4-4e97-983f-66dae32c33f2.webp",
+    "sourceUrl": "https://kimono.am/menu/9aaf1365-4cc4-4e97-983f-66dae32c33f2",
+    "weightGrams": 350,
+    "piecesCount": 1
+  },
+  {
+    "id": "dde03e60-9778-478c-9a75-8f53323a6e9b",
+    "name": "Tuna Roll",
+    "localizedNames": {
+      "ru": "Туна ролл",
+      "hy": "Թունա ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 4300,
+    "imageAsset": "assets/images/dde03e60-9778-478c-9a75-8f53323a6e9b.webp",
+    "sourceUrl": "https://kimono.am/menu/dde03e60-9778-478c-9a75-8f53323a6e9b",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "edadff70-be76-48de-a801-f0b76e553798",
+    "name": "Spicy Chicken",
+    "localizedNames": {
+      "ru": "Спайси чикен",
+      "hy": "Սփայսի Չիքեն"
+    },
+    "category": "roll",
+    "priceAmd": 3300,
+    "imageAsset": "assets/images/edadff70-be76-48de-a801-f0b76e553798.webp",
+    "sourceUrl": "https://kimono.am/menu/edadff70-be76-48de-a801-f0b76e553798",
+    "weightGrams": 270,
+    "piecesCount": 8
+  },
+  {
+    "id": "1d799d2b-f17b-44dd-aa60-cab3d0d640b3",
+    "name": "Sandwich Roll Eel",
+    "localizedNames": {
+      "ru": "Сэндвич ролл с угрём",
+      "hy": "Սենդվիչ ռոլլ օձաձկով"
+    },
+    "category": "roll",
+    "priceAmd": 3000,
+    "imageAsset": "assets/images/1d799d2b-f17b-44dd-aa60-cab3d0d640b3.webp",
+    "sourceUrl": "https://kimono.am/menu/1d799d2b-f17b-44dd-aa60-cab3d0d640b3",
+    "weightGrams": 190,
+    "piecesCount": 4
+  },
+  {
+    "id": "2bcb44b5-cf0f-43b9-ac9f-2099db545268",
+    "name": "Sandwich Roll Shrimp",
+    "localizedNames": {
+      "ru": "Сэндвич ролл с креветкой",
+      "hy": "Սենդվիչ ռոլլ մանրաձովախեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 3000,
+    "imageAsset": "assets/images/2bcb44b5-cf0f-43b9-ac9f-2099db545268.webp",
+    "sourceUrl": "https://kimono.am/menu/2bcb44b5-cf0f-43b9-ac9f-2099db545268",
+    "weightGrams": 190,
+    "piecesCount": 4
+  },
+  {
+    "id": "5513b11d-0170-4aa0-bea1-ee4200c2e3dc",
+    "name": "Ichi",
+    "localizedNames": {
+      "ru": "Ичи",
+      "hy": "Իչի"
+    },
+    "category": "roll",
+    "priceAmd": 3900,
+    "imageAsset": "assets/images/5513b11d-0170-4aa0-bea1-ee4200c2e3dc.webp",
+    "sourceUrl": "https://kimono.am/menu/5513b11d-0170-4aa0-bea1-ee4200c2e3dc",
+    "weightGrams": 270,
+    "piecesCount": 8
+  },
+  {
+    "id": "5fe4bc73-804a-42e6-a129-d9967f006e23",
+    "name": "Yasai Maki",
+    "localizedNames": {
+      "ru": "Ясай маки",
+      "hy": "Յասայ մակի"
+    },
+    "category": "roll",
+    "priceAmd": 2000,
+    "imageAsset": "assets/images/5fe4bc73-804a-42e6-a129-d9967f006e23.webp",
+    "sourceUrl": "https://kimono.am/menu/5fe4bc73-804a-42e6-a129-d9967f006e23",
+    "weightGrams": 200,
+    "piecesCount": 8
+  },
+  {
+    "id": "8bf55b49-be20-48c6-8cd0-d0ae51694fae",
+    "name": "Unagi Tempura",
+    "localizedNames": {
+      "ru": "Унаги темпура",
+      "hy": "Ունագի տեմպուրա"
+    },
+    "category": "roll",
+    "priceAmd": 3600,
+    "imageAsset": "assets/images/8bf55b49-be20-48c6-8cd0-d0ae51694fae.webp",
+    "sourceUrl": "https://kimono.am/menu/8bf55b49-be20-48c6-8cd0-d0ae51694fae",
+    "weightGrams": 280,
+    "piecesCount": 8
+  },
+  {
+    "id": "982a9d65-c3cb-4f89-bf74-6c29aa3219d0",
+    "name": "Sandwich Roll Salmon",
+    "localizedNames": {
+      "ru": "Сэндвич ролл с лососем",
+      "hy": "Սենդվիչ ռոլլ սաղմոնով"
+    },
+    "category": "roll",
+    "priceAmd": 2800,
+    "imageAsset": "assets/images/982a9d65-c3cb-4f89-bf74-6c29aa3219d0.webp",
+    "sourceUrl": "https://kimono.am/menu/982a9d65-c3cb-4f89-bf74-6c29aa3219d0",
+    "weightGrams": 190,
+    "piecesCount": 4
+  },
+  {
+    "id": "9c9b4646-6e9b-4b70-a70d-d53ade54424b",
+    "name": "Sandwich Roll Crab",
+    "localizedNames": {
+      "ru": "Сэндвич ролл с крабом",
+      "hy": "Սենդվիչ ռոլլ խեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 2600,
+    "imageAsset": "assets/images/9c9b4646-6e9b-4b70-a70d-d53ade54424b.webp",
+    "sourceUrl": "https://kimono.am/menu/9c9b4646-6e9b-4b70-a70d-d53ade54424b",
+    "weightGrams": 190,
+    "piecesCount": 4
+  },
+  {
+    "id": "c3473d10-e9e6-4f6c-9058-e333e799bf4b",
+    "name": "Greek Roll",
+    "localizedNames": {
+      "ru": "Греческий ролл",
+      "hy": "Հունական ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 2500,
+    "imageAsset": "assets/images/c3473d10-e9e6-4f6c-9058-e333e799bf4b.webp",
+    "sourceUrl": "https://kimono.am/menu/c3473d10-e9e6-4f6c-9058-e333e799bf4b",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "dfd4cb15-d833-49e5-96d3-0cef805d1ff8",
+    "name": "Kani Hot",
+    "localizedNames": {
+      "ru": "Кани хот",
+      "hy": "Կանի հոթ"
+    },
+    "category": "roll",
+    "priceAmd": 2900,
+    "imageAsset": "assets/images/dfd4cb15-d833-49e5-96d3-0cef805d1ff8.webp",
+    "sourceUrl": "https://kimono.am/menu/dfd4cb15-d833-49e5-96d3-0cef805d1ff8",
+    "weightGrams": 260,
+    "piecesCount": 8
+  },
+  {
+    "id": "d164558c-340b-49cb-aace-1bf45d5b09d7",
+    "name": "Butakon",
+    "localizedNames": {
+      "ru": "Бутакон",
+      "hy": "Բուտակոն"
+    },
+    "category": "roll",
+    "priceAmd": 2400,
+    "imageAsset": "assets/images/d164558c-340b-49cb-aace-1bf45d5b09d7.webp",
+    "sourceUrl": "https://kimono.am/menu/d164558c-340b-49cb-aace-1bf45d5b09d7",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "e83f85ea-d615-4e51-9742-0dec8e658829",
+    "name": "Yasai Tobiko",
+    "localizedNames": {
+      "ru": "Ясай тобико",
+      "hy": "Յասայ տոբիկո"
+    },
+    "category": "roll",
+    "priceAmd": 2500,
+    "imageAsset": "assets/images/e83f85ea-d615-4e51-9742-0dec8e658829.webp",
+    "sourceUrl": "https://kimono.am/menu/e83f85ea-d615-4e51-9742-0dec8e658829",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "f084725a-ce5e-49cb-9153-d8e37fa104cb",
+    "name": "Spicy Tomago",
+    "localizedNames": {
+      "ru": "Спайси томаго",
+      "hy": "Սպայսի տոմագո"
+    },
+    "category": "roll",
+    "priceAmd": 3300,
+    "imageAsset": "assets/images/f084725a-ce5e-49cb-9153-d8e37fa104cb.webp",
+    "sourceUrl": "https://kimono.am/menu/f084725a-ce5e-49cb-9153-d8e37fa104cb",
+    "weightGrams": 270,
+    "piecesCount": 8
+  },
+  {
+    "id": "1930ea9d-192c-46e6-aac0-9bd328fd81e6",
+    "name": "Ebi tomago",
+    "localizedNames": {
+      "ru": "Эби томаго",
+      "hy": "Էբի տոմադո"
+    },
+    "category": "roll",
+    "priceAmd": 3800,
+    "imageAsset": "assets/images/1930ea9d-192c-46e6-aac0-9bd328fd81e6.webp",
+    "sourceUrl": "https://kimono.am/menu/1930ea9d-192c-46e6-aac0-9bd328fd81e6",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "19ead5a9-88f5-4b43-bba7-7dfae62ed1b6",
+    "name": "Ume No Rice",
+    "localizedNames": {
+      "ru": "Уме без риса",
+      "hy": "Ումե առանց բրինձ"
+    },
+    "category": "roll",
+    "priceAmd": 5000,
+    "imageAsset": "assets/images/19ead5a9-88f5-4b43-bba7-7dfae62ed1b6.webp",
+    "sourceUrl": "https://kimono.am/menu/19ead5a9-88f5-4b43-bba7-7dfae62ed1b6",
+    "weightGrams": 220,
+    "piecesCount": 8
+  },
+  {
+    "id": "38c5cbce-bcbb-44ae-b4ff-21ef65f9d838",
+    "name": "Double Ebi Roll",
+    "localizedNames": {
+      "ru": "Дабл Эби ролл",
+      "hy": "Դաբլ Էբի ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 4000,
+    "imageAsset": "assets/images/38c5cbce-bcbb-44ae-b4ff-21ef65f9d838.webp",
+    "sourceUrl": "https://kimono.am/menu/38c5cbce-bcbb-44ae-b4ff-21ef65f9d838",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "4aedb984-738b-4676-a4e4-a77d8941522b",
+    "name": "Philadelphia with Apple",
+    "localizedNames": {
+      "ru": "Филадельфия с яблоком",
+      "hy": "Ֆիլադելֆիա խնձորով"
+    },
+    "category": "roll",
+    "priceAmd": 4000,
+    "imageAsset": "assets/images/4aedb984-738b-4676-a4e4-a77d8941522b.webp",
+    "sourceUrl": "https://kimono.am/menu/4aedb984-738b-4676-a4e4-a77d8941522b",
+    "weightGrams": 260,
+    "piecesCount": 8
+  },
+  {
+    "id": "4dd1d592-d6ef-4e23-ba79-cc9febcf1699",
+    "name": "Fried Roll Caesar",
+    "localizedNames": {
+      "ru": "Жареный ролл Цезарь",
+      "hy": "Տապակած ռոլլ Կեսար"
+    },
+    "category": "roll",
+    "priceAmd": 3500,
+    "imageAsset": "assets/images/4dd1d592-d6ef-4e23-ba79-cc9febcf1699.webp",
+    "sourceUrl": "https://kimono.am/menu/4dd1d592-d6ef-4e23-ba79-cc9febcf1699",
+    "weightGrams": 270,
+    "piecesCount": 8
+  },
+  {
+    "id": "57b34bb9-af61-42c0-8435-9e066de58ef4",
+    "name": "Izumidai",
+    "localizedNames": {
+      "ru": "Изумидай",
+      "hy": "Իզումիդայ"
+    },
+    "category": "roll",
+    "priceAmd": 3700,
+    "imageAsset": "assets/images/57b34bb9-af61-42c0-8435-9e066de58ef4.webp",
+    "sourceUrl": "https://kimono.am/menu/57b34bb9-af61-42c0-8435-9e066de58ef4",
+    "weightGrams": 260,
+    "piecesCount": 8
+  },
+  {
+    "id": "77823b6c-526a-4318-968b-27be023b09f8",
+    "name": "Salmon Cheese",
+    "localizedNames": {
+      "ru": "Салмон чиз",
+      "hy": "Սաղմոն չիզ"
+    },
+    "category": "roll",
+    "priceAmd": 2700,
+    "imageAsset": "assets/images/77823b6c-526a-4318-968b-27be023b09f8.webp",
+    "sourceUrl": "https://kimono.am/menu/77823b6c-526a-4318-968b-27be023b09f8",
+    "weightGrams": 200,
+    "piecesCount": 6
+  },
+  {
+    "id": "78506dbc-d463-4da6-9b12-e279ea69607f",
+    "name": "Sun Roll",
+    "localizedNames": {
+      "ru": "Сан ролл",
+      "hy": "Սան ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 4000,
+    "imageAsset": "assets/images/78506dbc-d463-4da6-9b12-e279ea69607f.webp",
+    "sourceUrl": "https://kimono.am/menu/78506dbc-d463-4da6-9b12-e279ea69607f",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "7d09c464-ab84-4278-8c7b-0429a1c7df89",
+    "name": "Osaka",
+    "localizedNames": {
+      "ru": "Осака",
+      "hy": "Օսակա"
+    },
+    "category": "roll",
+    "priceAmd": 3300,
+    "imageAsset": "assets/images/7d09c464-ab84-4278-8c7b-0429a1c7df89.webp",
+    "sourceUrl": "https://kimono.am/menu/7d09c464-ab84-4278-8c7b-0429a1c7df89",
+    "weightGrams": 240,
+    "piecesCount": 8
+  },
+  {
+    "id": "924c014d-1a41-4b7f-85e9-bfcbd3521204",
+    "name": "Philadelphia Premium",
+    "localizedNames": {
+      "ru": "Филадельфия премиум",
+      "hy": "Ֆիլադելֆիա պրեմիում"
+    },
+    "category": "roll",
+    "priceAmd": 4200,
+    "imageAsset": "assets/images/924c014d-1a41-4b7f-85e9-bfcbd3521204.webp",
+    "sourceUrl": "https://kimono.am/menu/924c014d-1a41-4b7f-85e9-bfcbd3521204",
+    "weightGrams": 280,
+    "piecesCount": 8
+  },
+  {
+    "id": "d48179eb-8279-46d4-9c51-bf33db7d3de1",
+    "name": "Baked Roll Salmon",
+    "localizedNames": {
+      "ru": "Запечённый ролл с лососем",
+      "hy": "Տապակած ռոլլ սաղմոնով"
+    },
+    "category": "roll",
+    "priceAmd": 3500,
+    "imageAsset": "assets/images/d48179eb-8279-46d4-9c51-bf33db7d3de1.webp",
+    "sourceUrl": "https://kimono.am/menu/d48179eb-8279-46d4-9c51-bf33db7d3de1",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "f0628d38-26ed-4dbc-9c5c-b5ae19d20764",
+    "name": "Kani tomago",
+    "localizedNames": {
+      "ru": "Кани томаго",
+      "hy": "Կանի տոմագո"
+    },
+    "category": "roll",
+    "priceAmd": 3200,
+    "imageAsset": "assets/images/f0628d38-26ed-4dbc-9c5c-b5ae19d20764.webp",
+    "sourceUrl": "https://kimono.am/menu/f0628d38-26ed-4dbc-9c5c-b5ae19d20764",
+    "weightGrams": 300,
+    "piecesCount": 8
+  },
+  {
+    "id": "00e05ef9-0a85-460c-bc05-3d4c046ebefe",
+    "name": "Green Eel",
+    "localizedNames": {
+      "ru": "Грин Ил",
+      "hy": "Գրին էպլ"
+    },
+    "category": "roll",
+    "priceAmd": 2500,
+    "imageAsset": "assets/images/00e05ef9-0a85-460c-bc05-3d4c046ebefe.webp",
+    "sourceUrl": "https://kimono.am/menu/00e05ef9-0a85-460c-bc05-3d4c046ebefe",
+    "weightGrams": 250,
+    "piecesCount": 8
+  },
+  {
+    "id": "04213734-a2d1-4540-bddd-8938c5f55b07",
+    "name": "Chuka Maki",
+    "localizedNames": {
+      "ru": "Чука маки",
+      "hy": "Չուկա մակի"
+    },
+    "category": "roll",
+    "priceAmd": 1600,
+    "imageAsset": "assets/images/04213734-a2d1-4540-bddd-8938c5f55b07.webp",
+    "sourceUrl": "https://kimono.am/menu/04213734-a2d1-4540-bddd-8938c5f55b07",
+    "weightGrams": 140,
+    "piecesCount": 8
+  },
+  {
+    "id": "0fddc1b7-3069-4c5d-851f-5cc4496f49b0",
+    "name": "Tori Kunsei",
+    "localizedNames": {
+      "ru": "Тори Кунсей",
+      "hy": "Տորի Կունսեյ"
+    },
+    "category": "roll",
+    "priceAmd": 2000,
+    "imageAsset": "assets/images/0fddc1b7-3069-4c5d-851f-5cc4496f49b0.webp",
+    "sourceUrl": "https://kimono.am/menu/0fddc1b7-3069-4c5d-851f-5cc4496f49b0",
+    "weightGrams": 200,
+    "piecesCount": 8
+  },
+  {
+    "id": "20c1ad06-1b71-49f9-af51-bcc5a6b9c0fe",
+    "name": "Hos Tate Maki",
+    "localizedNames": {
+      "ru": "Хос тате маки",
+      "hy": "Խոս տատե մակի"
+    },
+    "category": "roll",
+    "priceAmd": 2400,
+    "imageAsset": "assets/images/20c1ad06-1b71-49f9-af51-bcc5a6b9c0fe.webp",
+    "sourceUrl": "https://kimono.am/menu/20c1ad06-1b71-49f9-af51-bcc5a6b9c0fe",
+    "weightGrams": 150,
+    "piecesCount": 8
+  },
+  {
+    "id": "b4680ae1-2dfd-4127-9f17-767485cbd697",
+    "name": "Sushi Hot Dog Shrimp",
+    "localizedNames": {
+      "ru": "Суши хот-дог с креветкой",
+      "hy": "Սուշի հոթ-դոգ մանրաձովախեցգետնով"
+    },
+    "category": "roll",
+    "priceAmd": 4100,
+    "imageAsset": "assets/images/b4680ae1-2dfd-4127-9f17-767485cbd697.webp",
+    "sourceUrl": "https://kimono.am/menu/b4680ae1-2dfd-4127-9f17-767485cbd697",
+    "weightGrams": 400,
+    "piecesCount": 1
+  },
+  {
+    "id": "ba68462a-4f21-492b-a795-0ec66c919bca",
+    "name": "Hiyashi Roll",
+    "localizedNames": {
+      "ru": "Хияши ролл",
+      "hy": "Հիյաշի ռոլլ"
+    },
+    "category": "roll",
+    "priceAmd": 2500,
+    "imageAsset": "assets/images/ba68462a-4f21-492b-a795-0ec66c919bca.webp",
+    "sourceUrl": "https://kimono.am/menu/ba68462a-4f21-492b-a795-0ec66c919bca",
+    "weightGrams": 220,
+    "piecesCount": 8
+  },
+  {
+    "id": "dfd006a4-b431-4bcb-bd92-61161ad126f5",
+    "name": "Sushi Hot Dog Salmon",
+    "localizedNames": {
+      "ru": "Суши хот-дог с лососем",
+      "hy": "Սուշի հոթ-դոգ սաղմոնով"
+    },
+    "category": "roll",
+    "priceAmd": 4000,
+    "imageAsset": "assets/images/dfd006a4-b431-4bcb-bd92-61161ad126f5.webp",
+    "sourceUrl": "https://kimono.am/menu/dfd006a4-b431-4bcb-bd92-61161ad126f5",
+    "weightGrams": 400,
+    "piecesCount": 1
+  },
+  {
+    "id": "f1d66657-88d5-432b-8fd0-17d610203f71",
+    "name": "Shrimp Maki",
+    "localizedNames": {
+      "ru": "Маки с креветкой",
+      "hy": "Մանրաձովախեցգետնի մակի"
+    },
+    "category": "roll",
+    "priceAmd": 2100,
+    "imageAsset": "assets/images/f1d66657-88d5-432b-8fd0-17d610203f71.webp",
+    "sourceUrl": "https://kimono.am/menu/f1d66657-88d5-432b-8fd0-17d610203f71",
+    "weightGrams": 160,
+    "piecesCount": 8
+  },
+  {
+    "id": "a2f57413-411a-42d2-9cd4-6042968f1d52",
+    "name": "Margarita",
+    "localizedNames": {
+      "ru": "Маргарита",
+      "hy": "Մարգարիտա"
+    },
+    "category": "pizza",
+    "priceAmd": 4275,
+    "imageAsset": "assets/images/a2f57413-411a-42d2-9cd4-6042968f1d52.webp",
+    "sourceUrl": "https://kimono.am/menu/a2f57413-411a-42d2-9cd4-6042968f1d52",
+    "weightGrams": 550
+  },
+  {
+    "id": "542e9fdf-0770-45dd-8419-438c8727133d",
+    "name": "Pepperoni Small",
+    "localizedNames": {
+      "ru": "Пепперони маленькая",
+      "hy": "Պեպերոնի փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2700,
+    "imageAsset": "assets/images/542e9fdf-0770-45dd-8419-438c8727133d.webp",
+    "sourceUrl": "https://kimono.am/menu/542e9fdf-0770-45dd-8419-438c8727133d",
+    "weightGrams": 320
+  },
+  {
+    "id": "5c546f83-ed22-41ad-a9c1-0c1e5d53042d",
+    "name": "Vegetable Pizza",
+    "localizedNames": {
+      "ru": "Овощная пицца",
+      "hy": "Պիցցա բանջարեղենային"
+    },
+    "category": "pizza",
+    "priceAmd": 4275,
+    "imageAsset": "assets/images/5c546f83-ed22-41ad-a9c1-0c1e5d53042d.webp",
+    "sourceUrl": "https://kimono.am/menu/5c546f83-ed22-41ad-a9c1-0c1e5d53042d",
+    "weightGrams": 600
+  },
+  {
+    "id": "68bed039-3b96-4ba5-82fd-a1d75d8153f9",
+    "name": "Caesar Pizza",
+    "localizedNames": {
+      "ru": "Пицца Цезарь",
+      "hy": "Կեսար պիցցա"
+    },
+    "category": "pizza",
+    "priceAmd": 4750,
+    "imageAsset": "assets/images/68bed039-3b96-4ba5-82fd-a1d75d8153f9.webp",
+    "sourceUrl": "https://kimono.am/menu/68bed039-3b96-4ba5-82fd-a1d75d8153f9",
+    "weightGrams": 700
+  },
+  {
+    "id": "817d1416-ac79-4e12-85d3-c385ba1414b4",
+    "name": "Four Cheese",
+    "localizedNames": {
+      "ru": "Четыре сыра",
+      "hy": "Չորս պանիր"
+    },
+    "category": "pizza",
+    "priceAmd": 4750,
+    "imageAsset": "assets/images/817d1416-ac79-4e12-85d3-c385ba1414b4.webp",
+    "sourceUrl": "https://kimono.am/menu/817d1416-ac79-4e12-85d3-c385ba1414b4",
+    "weightGrams": 600
+  },
+  {
+    "id": "899e4956-2b1d-4c15-8ab3-4c58a619a4ca",
+    "name": "Margarita Small",
+    "localizedNames": {
+      "ru": "Маргарита маленькая",
+      "hy": "Մարգարիտա փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2430,
+    "imageAsset": "assets/images/899e4956-2b1d-4c15-8ab3-4c58a619a4ca.webp",
+    "sourceUrl": "https://kimono.am/menu/899e4956-2b1d-4c15-8ab3-4c58a619a4ca",
+    "weightGrams": 300
+  },
+  {
+    "id": "a9fc4bc6-3720-46d0-b243-b950b4e062d1",
+    "name": "Julienne",
+    "localizedNames": {
+      "ru": "Жюльен",
+      "hy": "Ժուլիեն"
+    },
+    "category": "pizza",
+    "priceAmd": 4750,
+    "imageAsset": "assets/images/a9fc4bc6-3720-46d0-b243-b950b4e062d1.webp",
+    "sourceUrl": "https://kimono.am/menu/a9fc4bc6-3720-46d0-b243-b950b4e062d1",
+    "weightGrams": 600
+  },
+  {
+    "id": "c68d73c5-fcea-4f9e-8f23-b6609c7d1d49",
+    "name": "Ham & Mushroom",
+    "localizedNames": {
+      "ru": "Ветчина и грибы",
+      "hy": "Խոզապուխտ և սունկ"
+    },
+    "category": "pizza",
+    "priceAmd": 4845,
+    "imageAsset": "assets/images/c68d73c5-fcea-4f9e-8f23-b6609c7d1d49.webp",
+    "sourceUrl": "https://kimono.am/menu/c68d73c5-fcea-4f9e-8f23-b6609c7d1d49",
+    "weightGrams": 650
+  },
+  {
+    "id": "de3b4b81-c059-402e-84b1-9f8f2b42823b",
+    "name": "Hawaiian",
+    "localizedNames": {
+      "ru": "Гавайская",
+      "hy": "Հավայան"
+    },
+    "category": "pizza",
+    "priceAmd": 4845,
+    "imageAsset": "assets/images/de3b4b81-c059-402e-84b1-9f8f2b42823b.webp",
+    "sourceUrl": "https://kimono.am/menu/de3b4b81-c059-402e-84b1-9f8f2b42823b",
+    "weightGrams": 600
+  },
+  {
+    "id": "f5936b94-0d96-48af-939a-7a1a5454b598",
+    "name": "Four Flavors",
+    "localizedNames": {
+      "ru": "Четыре вкуса",
+      "hy": "Չորս համ"
+    },
+    "category": "pizza",
+    "priceAmd": 5700,
+    "imageAsset": "assets/images/f5936b94-0d96-48af-939a-7a1a5454b598.webp",
+    "sourceUrl": "https://kimono.am/menu/f5936b94-0d96-48af-939a-7a1a5454b598",
+    "weightGrams": 700
+  },
+  {
+    "id": "fa7efc19-7931-4a73-99f2-7b682f44d2db",
+    "name": "Diablo",
+    "localizedNames": {
+      "ru": "Диабло",
+      "hy": "Դիաբլո"
+    },
+    "category": "pizza",
+    "priceAmd": 4750,
+    "imageAsset": "assets/images/fa7efc19-7931-4a73-99f2-7b682f44d2db.webp",
+    "sourceUrl": "https://kimono.am/menu/fa7efc19-7931-4a73-99f2-7b682f44d2db",
+    "weightGrams": 620
+  },
+  {
+    "id": "fb45677f-ecea-45c0-9b22-8af433af380f",
+    "name": "Meat Lovers",
+    "localizedNames": {
+      "ru": "Мясная",
+      "hy": "Մսային"
+    },
+    "category": "pizza",
+    "priceAmd": 5700,
+    "imageAsset": "assets/images/fb45677f-ecea-45c0-9b22-8af433af380f.webp",
+    "sourceUrl": "https://kimono.am/menu/fb45677f-ecea-45c0-9b22-8af433af380f",
+    "weightGrams": 700
+  },
+  {
+    "id": "289f59ca-f748-496f-9745-47836c1673a6",
+    "name": "Vegetable Pizza Small",
+    "localizedNames": {
+      "ru": "Овощная пицца маленькая",
+      "hy": "Բանջարեղենային պիցցա փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2430,
+    "imageAsset": "assets/images/289f59ca-f748-496f-9745-47836c1673a6.webp",
+    "sourceUrl": "https://kimono.am/menu/289f59ca-f748-496f-9745-47836c1673a6",
+    "weightGrams": 300
+  },
+  {
+    "id": "2dab3541-d18d-46e0-9200-90330ff0c015",
+    "name": "Hawaiian Small",
+    "localizedNames": {
+      "ru": "Гавайская маленькая",
+      "hy": "Հավայան փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2790,
+    "imageAsset": "assets/images/2dab3541-d18d-46e0-9200-90330ff0c015.webp",
+    "sourceUrl": "https://kimono.am/menu/2dab3541-d18d-46e0-9200-90330ff0c015",
+    "weightGrams": 360
+  },
+  {
+    "id": "380ba434-874d-4540-a54f-463775532a8b",
+    "name": "Chorizo",
+    "localizedNames": {
+      "ru": "Чоризо",
+      "hy": "Չորիզո"
+    },
+    "category": "pizza",
+    "priceAmd": 5500,
+    "imageAsset": "assets/images/380ba434-874d-4540-a54f-463775532a8b.webp",
+    "sourceUrl": "https://kimono.am/menu/380ba434-874d-4540-a54f-463775532a8b",
+    "weightGrams": 400
+  },
+  {
+    "id": "58a5eef3-c429-4334-8809-81246217659d",
+    "name": "Classic Pizza Small",
+    "localizedNames": {
+      "ru": "Классическая пицца маленькая",
+      "hy": "Պիցցա դասական փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2700,
+    "imageAsset": "assets/images/58a5eef3-c429-4334-8809-81246217659d.webp",
+    "sourceUrl": "https://kimono.am/menu/58a5eef3-c429-4334-8809-81246217659d",
+    "weightGrams": 350
+  },
+  {
+    "id": "6681bb23-da2a-4838-9668-4122203f47b2",
+    "name": "Ham & Mushroom Small",
+    "localizedNames": {
+      "ru": "Ветчина и грибы маленькая",
+      "hy": "Խոզապուխտ և սունկ փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2790,
+    "imageAsset": "assets/images/6681bb23-da2a-4838-9668-4122203f47b2.webp",
+    "sourceUrl": "https://kimono.am/menu/6681bb23-da2a-4838-9668-4122203f47b2",
+    "weightGrams": 350
+  },
+  {
+    "id": "771cf63b-3dd9-4e0a-928c-8bbad05cc28f",
+    "name": "Pepperoni",
+    "localizedNames": {
+      "ru": "Пепперони",
+      "hy": "Պեպերոնի"
+    },
+    "category": "pizza",
+    "priceAmd": 4750,
+    "imageAsset": "assets/images/771cf63b-3dd9-4e0a-928c-8bbad05cc28f.webp",
+    "sourceUrl": "https://kimono.am/menu/771cf63b-3dd9-4e0a-928c-8bbad05cc28f",
+    "weightGrams": 620
+  },
+  {
+    "id": "b0ef82bb-0c40-498e-9d6b-43b261adeb72",
+    "name": "Four Flavors Small",
+    "localizedNames": {
+      "ru": "Четыре вкуса маленькая",
+      "hy": "Չորս համ փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 3240,
+    "imageAsset": "assets/images/b0ef82bb-0c40-498e-9d6b-43b261adeb72.webp",
+    "sourceUrl": "https://kimono.am/menu/b0ef82bb-0c40-498e-9d6b-43b261adeb72",
+    "weightGrams": 400
+  },
+  {
+    "id": "dca7ae3f-5e38-4159-9f86-fe4eb7037fc9",
+    "name": "Caesar Pizza Small",
+    "localizedNames": {
+      "ru": "Пицца Цезарь маленькая",
+      "hy": "Կեսար պիցցա փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2700,
+    "imageAsset": "assets/images/dca7ae3f-5e38-4159-9f86-fe4eb7037fc9.webp",
+    "sourceUrl": "https://kimono.am/menu/dca7ae3f-5e38-4159-9f86-fe4eb7037fc9",
+    "weightGrams": 320
+  },
+  {
+    "id": "ee80a8a4-2550-403d-af52-2f44bd7cec8a",
+    "name": "Diablo Small",
+    "localizedNames": {
+      "ru": "Диабло маленькая",
+      "hy": "Դիաբլո փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2700,
+    "imageAsset": "assets/images/ee80a8a4-2550-403d-af52-2f44bd7cec8a.webp",
+    "sourceUrl": "https://kimono.am/menu/ee80a8a4-2550-403d-af52-2f44bd7cec8a",
+    "weightGrams": 350
+  },
+  {
+    "id": "f94bab63-2ed1-466f-ba95-f952debf12d3",
+    "name": "Meat Lovers Small",
+    "localizedNames": {
+      "ru": "Мясная маленькая",
+      "hy": "Մսային փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 3240,
+    "imageAsset": "assets/images/f94bab63-2ed1-466f-ba95-f952debf12d3.webp",
+    "sourceUrl": "https://kimono.am/menu/f94bab63-2ed1-466f-ba95-f952debf12d3",
+    "weightGrams": 400
+  },
+  {
+    "id": "fa9f559e-d5c2-429a-a320-54f6f30ed7e5",
+    "name": "Julienne Small",
+    "localizedNames": {
+      "ru": "Жюльен маленькая",
+      "hy": "Ժուլիեն փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2700,
+    "imageAsset": "assets/images/fa9f559e-d5c2-429a-a320-54f6f30ed7e5.webp",
+    "sourceUrl": "https://kimono.am/menu/fa9f559e-d5c2-429a-a320-54f6f30ed7e5",
+    "weightGrams": 350
+  },
+  {
+    "id": "1b9e9370-9e17-41d8-9b80-54bad651e109",
+    "name": "Classic Pizza",
+    "localizedNames": {
+      "ru": "Классическая пицца",
+      "hy": "Պիցցա դասական մեծ"
+    },
+    "category": "pizza",
+    "priceAmd": 4750,
+    "imageAsset": "assets/images/1b9e9370-9e17-41d8-9b80-54bad651e109.webp",
+    "sourceUrl": "https://kimono.am/menu/1b9e9370-9e17-41d8-9b80-54bad651e109",
+    "weightGrams": 700
+  },
+  {
+    "id": "9220a00f-df79-42cf-9918-7e89523c8b25",
+    "name": "Four Cheese Small",
+    "localizedNames": {
+      "ru": "Четыре сыра маленькая",
+      "hy": "Չորս պանիր փոքր"
+    },
+    "category": "pizza",
+    "priceAmd": 2700,
+    "imageAsset": "assets/images/9220a00f-df79-42cf-9918-7e89523c8b25.webp",
+    "sourceUrl": "https://kimono.am/menu/9220a00f-df79-42cf-9918-7e89523c8b25",
+    "weightGrams": 300
+  },
+  {
+    "id": "9a5c038c-e93f-4f23-a595-71d79316b254",
+    "name": "Shrimp Sushi",
+    "localizedNames": {
+      "ru": "Суши с креветкой",
+      "hy": "Մանրաձովախեցգետնով սուշի"
+    },
+    "category": "sushi",
+    "priceAmd": 1200,
+    "imageAsset": "assets/images/9a5c038c-e93f-4f23-a595-71d79316b254.webp",
+    "sourceUrl": "https://kimono.am/menu/9a5c038c-e93f-4f23-a595-71d79316b254",
+    "weightGrams": 35
+  },
+  {
+    "id": "a85d4b49-7846-4a41-861a-94321e8a6b15",
+    "name": "Eel Sushi",
+    "localizedNames": {
+      "ru": "Суши с угрём",
+      "hy": "Օձաձկով սուշի"
+    },
+    "category": "sushi",
+    "priceAmd": 1200,
+    "imageAsset": "assets/images/a85d4b49-7846-4a41-861a-94321e8a6b15.webp",
+    "sourceUrl": "https://kimono.am/menu/a85d4b49-7846-4a41-861a-94321e8a6b15",
+    "weightGrams": 35
+  },
+  {
+    "id": "fa18a55e-22fd-44f9-82e4-9ee410e34ff6",
+    "name": "Tuna Sushi",
+    "localizedNames": {
+      "ru": "Суши с тунцом",
+      "hy": "Թունայով սուշի"
+    },
+    "category": "sushi",
+    "priceAmd": 1100,
+    "imageAsset": "assets/images/fa18a55e-22fd-44f9-82e4-9ee410e34ff6.webp",
+    "sourceUrl": "https://kimono.am/menu/fa18a55e-22fd-44f9-82e4-9ee410e34ff6",
+    "weightGrams": 35
+  },
+  {
+    "id": "163b8a8c-3a55-469b-8c24-79135013d2f5",
+    "name": "Gunkan with Orange Tobiko",
+    "localizedNames": {
+      "ru": "Гункан с оранжевым тобико",
+      "hy": "Գունկան թռչող ձկան նարնջագույն ձկնկիթով"
+    },
+    "category": "sushi",
+    "priceAmd": 1100,
+    "imageAsset": "assets/images/163b8a8c-3a55-469b-8c24-79135013d2f5.webp",
+    "sourceUrl": "https://kimono.am/menu/163b8a8c-3a55-469b-8c24-79135013d2f5",
+    "weightGrams": 50
+  },
+  {
+    "id": "641ef233-b098-441f-8885-cf40cea9e1d2",
+    "name": "Spicy Tuna Gunkan",
+    "localizedNames": {
+      "ru": "Спайси гункан с тунцом",
+      "hy": "Գունկան թունայով"
+    },
+    "category": "sushi",
+    "priceAmd": 1000,
+    "imageAsset": "assets/images/641ef233-b098-441f-8885-cf40cea9e1d2.webp",
+    "sourceUrl": "https://kimono.am/menu/641ef233-b098-441f-8885-cf40cea9e1d2",
+    "weightGrams": 50
+  },
+  {
+    "id": "22f3bbde-5ed5-4f42-b990-d49b11ec3e37",
+    "name": "Gunkan with Salmon Roe",
+    "localizedNames": {
+      "ru": "Гункан с икрой лосося",
+      "hy": "Գունկան սաղմոնի ձկնկիթով"
+    },
+    "category": "sushi",
+    "priceAmd": 2200,
+    "imageAsset": "assets/images/22f3bbde-5ed5-4f42-b990-d49b11ec3e37.webp",
+    "sourceUrl": "https://kimono.am/menu/22f3bbde-5ed5-4f42-b990-d49b11ec3e37",
+    "weightGrams": 50
+  },
+  {
+    "id": "2e7efdf2-d296-45ec-a168-8208e2530e1f",
+    "name": "Spicy Salmon Gunkan",
+    "localizedNames": {
+      "ru": "Спайси гункан с лососем",
+      "hy": "Գունկան սաղմոնով"
+    },
+    "category": "sushi",
+    "priceAmd": 1000,
+    "imageAsset": "assets/images/2e7efdf2-d296-45ec-a168-8208e2530e1f.webp",
+    "sourceUrl": "https://kimono.am/menu/2e7efdf2-d296-45ec-a168-8208e2530e1f",
+    "weightGrams": 50
+  },
+  {
+    "id": "416bbdec-ec07-4419-9498-2351dcdc29aa",
+    "name": "Gunkan with Red Tobiko",
+    "localizedNames": {
+      "ru": "Гункан с красным тобико",
+      "hy": "Գունկան թռչող ձկան կարմիր ձկնկիթով"
+    },
+    "category": "sushi",
+    "priceAmd": 1100,
+    "imageAsset": "assets/images/416bbdec-ec07-4419-9498-2351dcdc29aa.webp",
+    "sourceUrl": "https://kimono.am/menu/416bbdec-ec07-4419-9498-2351dcdc29aa",
+    "weightGrams": 50
+  },
+  {
+    "id": "777bc5cd-0608-4b20-9497-dd257377d8fc",
+    "name": "Salmon Sushi",
+    "localizedNames": {
+      "ru": "Суши с лососем",
+      "hy": "Սաղմոնով սուշի"
+    },
+    "category": "sushi",
+    "priceAmd": 1100,
+    "imageAsset": "assets/images/777bc5cd-0608-4b20-9497-dd257377d8fc.webp",
+    "sourceUrl": "https://kimono.am/menu/777bc5cd-0608-4b20-9497-dd257377d8fc",
+    "weightGrams": 35
+  },
+  {
+    "id": "80d2681c-1bbc-4839-bd7d-fe6069e949f5",
+    "name": "Spicy Shrimp Gunkan",
+    "localizedNames": {
+      "ru": "Спайси гункан с креветкой",
+      "hy": "Գունկան մանրաձովախեցգետնով"
+    },
+    "category": "sushi",
+    "priceAmd": 1100,
+    "imageAsset": "assets/images/80d2681c-1bbc-4839-bd7d-fe6069e949f5.webp",
+    "sourceUrl": "https://kimono.am/menu/80d2681c-1bbc-4839-bd7d-fe6069e949f5",
+    "weightGrams": 50
+  },
+  {
+    "id": "98f514ed-e4dd-4dce-84bf-6c087262a5bd",
+    "name": "Gunkan with Green Tobiko",
+    "localizedNames": {
+      "ru": "Гункан с зелёным тобико",
+      "hy": "Գունկան թռչող ձկան կանաչ ձկնկիթով"
+    },
+    "category": "sushi",
+    "priceAmd": 1100,
+    "imageAsset": "assets/images/98f514ed-e4dd-4dce-84bf-6c087262a5bd.webp",
+    "sourceUrl": "https://kimono.am/menu/98f514ed-e4dd-4dce-84bf-6c087262a5bd",
+    "weightGrams": 50
+  },
+  {
+    "id": "9af6dc9d-8c59-4c65-a96d-df9acc341ad7",
+    "name": "Spicy Eel Gunkan",
+    "localizedNames": {
+      "ru": "Спайси гункан с угрём",
+      "hy": "Գունկան օձաձկով"
+    },
+    "category": "sushi",
+    "priceAmd": 1200,
+    "imageAsset": "assets/images/9af6dc9d-8c59-4c65-a96d-df9acc341ad7.webp",
+    "sourceUrl": "https://kimono.am/menu/9af6dc9d-8c59-4c65-a96d-df9acc341ad7",
+    "weightGrams": 50
+  },
+  {
+    "id": "b0db989a-a774-4c1a-b57e-ee4766b8e4d2",
+    "name": "Gunkan with Black Tobiko",
+    "localizedNames": {
+      "ru": "Гункан с чёрным тобико",
+      "hy": "Գունկան թռչող ձկան սև ձկնկիթով"
+    },
+    "category": "sushi",
+    "priceAmd": 1100,
+    "imageAsset": "assets/images/b0db989a-a774-4c1a-b57e-ee4766b8e4d2.webp",
+    "sourceUrl": "https://kimono.am/menu/b0db989a-a774-4c1a-b57e-ee4766b8e4d2",
+    "weightGrams": 50
+  },
+  {
+    "id": "a1bb4480-bc9e-4e1c-9d62-02c24bb3d208",
+    "name": "Chili Roll",
+    "localizedNames": {
+      "ru": "Чили ролл",
+      "hy": "Չիլի ռոլլ"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5100,
+    "imageAsset": "assets/images/a1bb4480-bc9e-4e1c-9d62-02c24bb3d208.webp",
+    "sourceUrl": "https://kimono.am/menu/a1bb4480-bc9e-4e1c-9d62-02c24bb3d208",
+    "weightGrams": 220
+  },
+  {
+    "id": "aba1027a-bd0d-4866-af9e-8440572029d5",
+    "name": "Avocado Ebi",
+    "localizedNames": {
+      "ru": "Авокадо Эби",
+      "hy": "Ավոկադո Էբի"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5100,
+    "imageAsset": "assets/images/aba1027a-bd0d-4866-af9e-8440572029d5.webp",
+    "sourceUrl": "https://kimono.am/menu/aba1027a-bd0d-4866-af9e-8440572029d5",
+    "weightGrams": 250
+  },
+  {
+    "id": "360f1dec-0b6b-41fc-bc50-d0fd0d9934e6",
+    "name": "Philadelphia Orange",
+    "localizedNames": {
+      "ru": "Филадельфия Апельсин",
+      "hy": "Ֆիլադելֆիա Նարինջ"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 4875,
+    "imageAsset": "assets/images/360f1dec-0b6b-41fc-bc50-d0fd0d9934e6.webp",
+    "sourceUrl": "https://kimono.am/menu/360f1dec-0b6b-41fc-bc50-d0fd0d9934e6",
+    "weightGrams": 280
+  },
+  {
+    "id": "430222cb-4801-4729-9d4e-b707d71e9ae2",
+    "name": "Shishimi Roll",
+    "localizedNames": {
+      "ru": "Шишими ролл",
+      "hy": "Շիշիմի ռոլլ"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 6000,
+    "imageAsset": "assets/images/430222cb-4801-4729-9d4e-b707d71e9ae2.webp",
+    "sourceUrl": "https://kimono.am/menu/430222cb-4801-4729-9d4e-b707d71e9ae2",
+    "weightGrams": 260
+  },
+  {
+    "id": "66168c24-1304-4114-8186-f33a31623b61",
+    "name": "Tuna Luxe",
+    "localizedNames": {
+      "ru": "Туна Люкс",
+      "hy": "Թունա Լյուքս"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5400,
+    "imageAsset": "assets/images/66168c24-1304-4114-8186-f33a31623b61.webp",
+    "sourceUrl": "https://kimono.am/menu/66168c24-1304-4114-8186-f33a31623b61",
+    "weightGrams": 300
+  },
+  {
+    "id": "78e294a8-fe3d-4ce5-a304-5bc668d2f5ab",
+    "name": "California Eel",
+    "localizedNames": {
+      "ru": "Калифорния с угрём",
+      "hy": "Կալիֆորնիա օձաձուկ"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5100,
+    "imageAsset": "assets/images/78e294a8-fe3d-4ce5-a304-5bc668d2f5ab.webp",
+    "sourceUrl": "https://kimono.am/menu/78e294a8-fe3d-4ce5-a304-5bc668d2f5ab",
+    "weightGrams": 260
+  },
+  {
+    "id": "ab4c4beb-c16c-4461-86bd-ca560c7cf1ed",
+    "name": "Tuna Cheese Roll",
+    "localizedNames": {
+      "ru": "Ролл Туна Чиз",
+      "hy": "Թունա Չիզ ռոլլ"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5550,
+    "imageAsset": "assets/images/ab4c4beb-c16c-4461-86bd-ca560c7cf1ed.webp",
+    "sourceUrl": "https://kimono.am/menu/ab4c4beb-c16c-4461-86bd-ca560c7cf1ed",
+    "weightGrams": 300
+  },
+  {
+    "id": "d9150984-73f1-40e8-90f9-cc9d235bbcd0",
+    "name": "California Luxe",
+    "localizedNames": {
+      "ru": "Калифорния Люкс",
+      "hy": "Կալիֆորնիա Լյուքս"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5100,
+    "imageAsset": "assets/images/d9150984-73f1-40e8-90f9-cc9d235bbcd0.webp",
+    "sourceUrl": "https://kimono.am/menu/d9150984-73f1-40e8-90f9-cc9d235bbcd0",
+    "weightGrams": 260
+  },
+  {
+    "id": "00978ae1-b30d-4fb8-bedd-de5060c19c86",
+    "name": "Philadelphia Ultima",
+    "localizedNames": {
+      "ru": "Филадельфия Ультима",
+      "hy": "Ֆիլադելֆիա Ուլտիմա"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 7500,
+    "imageAsset": "assets/images/00978ae1-b30d-4fb8-bedd-de5060c19c86.webp",
+    "sourceUrl": "https://kimono.am/menu/00978ae1-b30d-4fb8-bedd-de5060c19c86",
+    "weightGrams": 360
+  },
+  {
+    "id": "049434e5-2326-491f-9a05-46ed2b0a6d07",
+    "name": "Philadelphia Ebi",
+    "localizedNames": {
+      "ru": "Филадельфия Эби",
+      "hy": "Ֆիլադելֆիա Էբի"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 4650,
+    "imageAsset": "assets/images/049434e5-2326-491f-9a05-46ed2b0a6d07.webp",
+    "sourceUrl": "https://kimono.am/menu/049434e5-2326-491f-9a05-46ed2b0a6d07",
+    "weightGrams": 280
+  },
+  {
+    "id": "287132ef-e22d-48a1-8a98-94fae6527088",
+    "name": "California Ebi",
+    "localizedNames": {
+      "ru": "Калифорния Эби",
+      "hy": "Կալիֆորնիա Էբի"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5100,
+    "imageAsset": "assets/images/287132ef-e22d-48a1-8a98-94fae6527088.webp",
+    "sourceUrl": "https://kimono.am/menu/287132ef-e22d-48a1-8a98-94fae6527088",
+    "weightGrams": 270
+  },
+  {
+    "id": "5ed3f6dc-0c3b-4ffe-aead-03b6670fee0e",
+    "name": "Florida Roll",
+    "localizedNames": {
+      "ru": "Флорида ролл",
+      "hy": "Ֆլորիդա ռոլլ"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 4500,
+    "imageAsset": "assets/images/5ed3f6dc-0c3b-4ffe-aead-03b6670fee0e.webp",
+    "sourceUrl": "https://kimono.am/menu/5ed3f6dc-0c3b-4ffe-aead-03b6670fee0e",
+    "weightGrams": 250
+  },
+  {
+    "id": "7a5e43a9-07ca-488a-a0a6-594e81443cc4",
+    "name": "Spicy Tuna",
+    "localizedNames": {
+      "ru": "Спайси Туна",
+      "hy": "Սպայսի Թունա"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5325,
+    "imageAsset": "assets/images/7a5e43a9-07ca-488a-a0a6-594e81443cc4.webp",
+    "sourceUrl": "https://kimono.am/menu/7a5e43a9-07ca-488a-a0a6-594e81443cc4",
+    "weightGrams": 300
+  },
+  {
+    "id": "a0d4faa6-a1f8-4c92-81d9-ce9f6ec29922",
+    "name": "Arigato Roll",
+    "localizedNames": {
+      "ru": "Аригато ролл",
+      "hy": "Արիգատո ռոլլ"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 5250,
+    "imageAsset": "assets/images/a0d4faa6-a1f8-4c92-81d9-ce9f6ec29922.webp",
+    "sourceUrl": "https://kimono.am/menu/a0d4faa6-a1f8-4c92-81d9-ce9f6ec29922",
+    "weightGrams": 280
+  },
+  {
+    "id": "b2b617a8-b998-40d1-ae4c-f8013fbd49e7",
+    "name": "Full Cheese Philadelphia",
+    "localizedNames": {
+      "ru": "Фулл Чиз Филадельфия",
+      "hy": "Ֆուլ Չիզ Ֆիլադելֆիա"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 4500,
+    "imageAsset": "assets/images/b2b617a8-b998-40d1-ae4c-f8013fbd49e7.webp",
+    "sourceUrl": "https://kimono.am/menu/b2b617a8-b998-40d1-ae4c-f8013fbd49e7",
+    "weightGrams": 260
+  },
+  {
+    "id": "f5441238-0c1e-48a9-bdf0-b4873198f35c",
+    "name": "Philadelphia Kunsei",
+    "localizedNames": {
+      "ru": "Филадельфия Кунсей",
+      "hy": "Ֆիլադելֆիա Կունսեյ"
+    },
+    "category": "premiumRoll",
+    "priceAmd": 4800,
+    "imageAsset": "assets/images/f5441238-0c1e-48a9-bdf0-b4873198f35c.webp",
+    "sourceUrl": "https://kimono.am/menu/f5441238-0c1e-48a9-bdf0-b4873198f35c",
+    "weightGrams": 260
+  },
+  {
+    "id": "9353ba69-fd5e-427a-9398-f78bb31e44f4",
+    "name": "Soba",
+    "localizedNames": {
+      "ru": "Соба",
+      "hy": "Սոբա"
+    },
+    "category": "wok",
+    "priceAmd": 2340,
+    "imageAsset": "assets/images/9353ba69-fd5e-427a-9398-f78bb31e44f4.webp",
+    "sourceUrl": "https://kimono.am/menu/9353ba69-fd5e-427a-9398-f78bb31e44f4",
+    "weightGrams": 250
+  },
+  {
+    "id": "6854f60d-2d76-4b5a-af85-95956aaa6f5a",
+    "name": "Chahan",
+    "localizedNames": {
+      "ru": "Чахан",
+      "hy": "Չահան"
+    },
+    "category": "wok",
+    "priceAmd": 2340,
+    "imageAsset": "assets/images/6854f60d-2d76-4b5a-af85-95956aaa6f5a.webp",
+    "sourceUrl": "https://kimono.am/menu/6854f60d-2d76-4b5a-af85-95956aaa6f5a",
+    "weightGrams": 250
+  },
+  {
+    "id": "a15270b8-638c-4cbf-885e-708ecaafd7d1",
+    "name": "Funchoza",
+    "localizedNames": {
+      "ru": "Фунчоза",
+      "hy": "Ֆունչոզա"
+    },
+    "category": "wok",
+    "priceAmd": 2340,
+    "imageAsset": "assets/images/a15270b8-638c-4cbf-885e-708ecaafd7d1.webp",
+    "sourceUrl": "https://kimono.am/menu/a15270b8-638c-4cbf-885e-708ecaafd7d1",
+    "weightGrams": 250
+  },
+  {
+    "id": "b736cf0c-bf6c-4a23-9476-78efb4ba435b",
+    "name": "Udon",
+    "localizedNames": {
+      "ru": "Удон",
+      "hy": "Ուդոն"
+    },
+    "category": "wok",
+    "priceAmd": 2340,
+    "imageAsset": "assets/images/b736cf0c-bf6c-4a23-9476-78efb4ba435b.webp",
+    "sourceUrl": "https://kimono.am/menu/b736cf0c-bf6c-4a23-9476-78efb4ba435b",
+    "weightGrams": 250
+  },
+  {
+    "id": "8edbae38-52e6-414c-ba58-c1ba84e2ee8a",
+    "name": "Shrimp Poke",
+    "localizedNames": {
+      "ru": "Поке с креветками",
+      "hy": "Պոկե մանրաձովախեցգետնով"
+    },
+    "category": "poke",
+    "priceAmd": 4680,
+    "imageAsset": "assets/images/8edbae38-52e6-414c-ba58-c1ba84e2ee8a.webp",
+    "sourceUrl": "https://kimono.am/menu/8edbae38-52e6-414c-ba58-c1ba84e2ee8a",
+    "weightGrams": 550
+  },
+  {
+    "id": "3161eceb-903e-41ef-914d-c6bd04afe939",
+    "name": "Salmon Poke",
+    "localizedNames": {
+      "ru": "Поке с лососем",
+      "hy": "Պոկե սաղմոնով"
+    },
+    "category": "poke",
+    "priceAmd": 4950,
+    "imageAsset": "assets/images/3161eceb-903e-41ef-914d-c6bd04afe939.webp",
+    "sourceUrl": "https://kimono.am/menu/3161eceb-903e-41ef-914d-c6bd04afe939",
+    "weightGrams": 550
+  },
+  {
+    "id": "e2aba6e6-7fab-4246-be16-8358767c05ab",
+    "name": "Eel Poke",
+    "localizedNames": {
+      "ru": "Поке с угрём",
+      "hy": "Պոկե օձաձկով"
+    },
+    "category": "poke",
+    "priceAmd": 5400,
+    "imageAsset": "assets/images/e2aba6e6-7fab-4246-be16-8358767c05ab.webp",
+    "sourceUrl": "https://kimono.am/menu/e2aba6e6-7fab-4246-be16-8358767c05ab",
+    "weightGrams": 550
+  },
+  {
+    "id": "ca9a567e-4907-4a9a-ae75-26f620897be9",
+    "name": "Smoked Salmon Poke",
+    "localizedNames": {
+      "ru": "Поке с копчёным лососем",
+      "hy": "Պոկե ծխեցված սաղմոնով"
+    },
+    "category": "poke",
+    "priceAmd": 5130,
+    "imageAsset": "assets/images/ca9a567e-4907-4a9a-ae75-26f620897be9.webp",
+    "sourceUrl": "https://kimono.am/menu/ca9a567e-4907-4a9a-ae75-26f620897be9",
+    "weightGrams": 550
+  },
+  {
+    "id": "ca89f959-cc14-490e-b69e-e5c8b7619dd8",
+    "name": "Tuna Poke",
+    "localizedNames": {
+      "ru": "Поке с тунцом",
+      "hy": "Պոկե թունայով"
+    },
+    "category": "poke",
+    "priceAmd": 4500,
+    "imageAsset": "assets/images/ca89f959-cc14-490e-b69e-e5c8b7619dd8.webp",
+    "sourceUrl": "https://kimono.am/menu/ca89f959-cc14-490e-b69e-e5c8b7619dd8",
+    "weightGrams": 550
+  },
+  {
+    "id": "63bc5c21-1d5b-48b9-a710-5d54be7cc146",
+    "name": "Chicken Poke",
+    "localizedNames": {
+      "ru": "Поке с курицей",
+      "hy": "Պոկե հավով"
+    },
+    "category": "poke",
+    "priceAmd": 3600,
+    "imageAsset": "assets/images/63bc5c21-1d5b-48b9-a710-5d54be7cc146.webp",
+    "sourceUrl": "https://kimono.am/menu/63bc5c21-1d5b-48b9-a710-5d54be7cc146",
+    "weightGrams": 550
+  },
+  {
+    "id": "282fe663-020a-4c82-bc33-e3d438425447",
+    "name": "Smoked Tuna Poke",
+    "localizedNames": {
+      "ru": "Поке с копчёным тунцом",
+      "hy": "Պոկե ծխեցված թունայով"
+    },
+    "category": "poke",
+    "priceAmd": 4770,
+    "imageAsset": "assets/images/282fe663-020a-4c82-bc33-e3d438425447.webp",
+    "sourceUrl": "https://kimono.am/menu/282fe663-020a-4c82-bc33-e3d438425447",
+    "weightGrams": 550
+  },
+  {
+    "id": "02d9a3dd-ce47-4cab-81e8-6d555ac71f14",
+    "name": "Ginger",
+    "localizedNames": {
+      "ru": "Имбирь",
+      "hy": "Կոճապղպեղ"
+    },
+    "category": "sauce",
+    "priceAmd": 350,
+    "imageAsset": "assets/images/02d9a3dd-ce47-4cab-81e8-6d555ac71f14.webp",
+    "sourceUrl": "https://kimono.am/menu/02d9a3dd-ce47-4cab-81e8-6d555ac71f14",
+    "weightGrams": 50
+  },
+  {
+    "id": "c2e1e140-3c50-4941-839d-18a0587db4ff",
+    "name": "Wasabi",
+    "localizedNames": {
+      "ru": "Васаби",
+      "hy": "Վասաբի"
+    },
+    "category": "sauce",
+    "priceAmd": 350,
+    "imageAsset": "assets/images/c2e1e140-3c50-4941-839d-18a0587db4ff.webp",
+    "sourceUrl": "https://kimono.am/menu/c2e1e140-3c50-4941-839d-18a0587db4ff",
+    "weightGrams": 30
+  },
+  {
+    "id": "d4bc3569-83ab-4694-a90b-2649c363ff33",
+    "name": "Spicy Sauce",
+    "localizedNames": {
+      "ru": "Спайси соус",
+      "hy": "Սփայսի սոուս"
+    },
+    "category": "sauce",
+    "priceAmd": 400,
+    "imageAsset": "assets/images/d4bc3569-83ab-4694-a90b-2649c363ff33.webp",
+    "sourceUrl": "https://kimono.am/menu/d4bc3569-83ab-4694-a90b-2649c363ff33",
+    "weightGrams": 40
+  },
+  {
+    "id": "f9282f9d-3c44-4ee7-98ab-a6d60f2992a8",
+    "name": "Sesame Sauce",
+    "localizedNames": {
+      "ru": "Кунжутный соус",
+      "hy": "Քունջութի սոուս"
+    },
+    "category": "sauce",
+    "priceAmd": 500,
+    "imageAsset": "assets/images/f9282f9d-3c44-4ee7-98ab-a6d60f2992a8.webp",
+    "sourceUrl": "https://kimono.am/menu/f9282f9d-3c44-4ee7-98ab-a6d60f2992a8",
+    "weightGrams": 50
+  },
+  {
+    "id": "37180935-0a30-4b2a-ae46-108f204b75d9",
+    "name": "Cheese Sauce",
+    "localizedNames": {
+      "ru": "Сырный соус",
+      "hy": "Պանրային սոուս"
+    },
+    "category": "sauce",
+    "priceAmd": 500,
+    "imageAsset": "assets/images/37180935-0a30-4b2a-ae46-108f204b75d9.webp",
+    "sourceUrl": "https://kimono.am/menu/37180935-0a30-4b2a-ae46-108f204b75d9",
+    "weightGrams": 50
+  },
+  {
+    "id": "1be87e47-de59-434e-9ad5-4e9a3495a0f9",
+    "name": "Soy Sauce",
+    "localizedNames": {
+      "ru": "Соевый соус",
+      "hy": "Սոյայի սոուս"
+    },
+    "category": "sauce",
+    "priceAmd": 500,
+    "imageAsset": "assets/images/1be87e47-de59-434e-9ad5-4e9a3495a0f9.webp",
+    "sourceUrl": "https://kimono.am/menu/1be87e47-de59-434e-9ad5-4e9a3495a0f9",
+    "weightGrams": 80
+  },
+  {
+    "id": "739a6b0e-ecbb-40d3-a05a-df2fc3932b42",
+    "name": "Sweet Chili Sauce",
+    "localizedNames": {
+      "ru": "Сладкий чили соус",
+      "hy": "Սվիթ-չիլի սոուս"
+    },
+    "category": "sauce",
+    "priceAmd": 450,
+    "imageAsset": "assets/images/739a6b0e-ecbb-40d3-a05a-df2fc3932b42.webp",
+    "sourceUrl": "https://kimono.am/menu/739a6b0e-ecbb-40d3-a05a-df2fc3932b42",
+    "weightGrams": 40
+  },
+  {
+    "id": "c0cf8e2d-c5cc-410f-98c1-3e13b5d03f74",
+    "name": "Red Sauce",
+    "localizedNames": {
+      "ru": "Красный соус",
+      "hy": "Կարմիր սոուս"
+    },
+    "category": "sauce",
+    "priceAmd": 500,
+    "imageAsset": "assets/images/c0cf8e2d-c5cc-410f-98c1-3e13b5d03f74.webp",
+    "sourceUrl": "https://kimono.am/menu/c0cf8e2d-c5cc-410f-98c1-3e13b5d03f74",
+    "weightGrams": 50
+  },
+  {
+    "id": "36b61cb0-96a1-42c9-bbf1-0f516d98986f",
+    "name": "Il Primo Tomato",
+    "localizedNames": {
+      "ru": "Иль Примо Томат",
+      "hy": "Իլ Պրիմո լոլիկի"
+    },
+    "category": "drink",
+    "priceAmd": 700,
+    "imageAsset": "assets/images/36b61cb0-96a1-42c9-bbf1-0f516d98986f.webp",
+    "sourceUrl": "https://kimono.am/menu/36b61cb0-96a1-42c9-bbf1-0f516d98986f",
+    "weightGrams": 200
+  },
+  {
+    "id": "2cb5a6d6-3516-4fea-a25e-4379b1339fe4",
+    "name": "Coca-Cola 500 ml",
+    "localizedNames": {
+      "ru": "Кока-Кола 500 мл",
+      "hy": "Կոկա-Կոլա 500 մլ"
+    },
+    "category": "drink",
+    "priceAmd": 500,
+    "imageAsset": "assets/images/2cb5a6d6-3516-4fea-a25e-4379b1339fe4.webp",
+    "sourceUrl": "https://kimono.am/menu/2cb5a6d6-3516-4fea-a25e-4379b1339fe4",
+    "weightGrams": 500
+  },
+  {
+    "id": "b24a0ce8-dd23-40cb-bfcd-78f2c96ce672",
+    "name": "Coca-Cola 250 ml",
+    "localizedNames": {
+      "ru": "Кока-Кола 250 мл",
+      "hy": "Կոկա-Կոլա 250 մլ"
+    },
+    "category": "drink",
+    "priceAmd": 400,
+    "imageAsset": "assets/images/b24a0ce8-dd23-40cb-bfcd-78f2c96ce672.webp",
+    "sourceUrl": "https://kimono.am/menu/b24a0ce8-dd23-40cb-bfcd-78f2c96ce672",
+    "weightGrams": 250
+  },
+  {
+    "id": "e28ab6be-a269-4f9b-bf4a-e9c4264427e2",
+    "name": "Fanta Mandarin",
+    "localizedNames": {
+      "ru": "Фанта Мандарин",
+      "hy": "Ֆանտա մանդարին"
+    },
+    "category": "drink",
+    "priceAmd": 550,
+    "imageAsset": "assets/images/e28ab6be-a269-4f9b-bf4a-e9c4264427e2.webp",
+    "sourceUrl": "https://kimono.am/menu/e28ab6be-a269-4f9b-bf4a-e9c4264427e2",
+    "weightGrams": 500
+  },
+  {
+    "id": "26dee422-139a-431b-9a3c-0b690e782d25",
+    "name": "Sprite 500 ml",
+    "localizedNames": {
+      "ru": "Спрайт 500 мл",
+      "hy": "Սփրայթ 500 մլ"
+    },
+    "category": "drink",
+    "priceAmd": 500,
+    "imageAsset": "assets/images/26dee422-139a-431b-9a3c-0b690e782d25.webp",
+    "sourceUrl": "https://kimono.am/menu/26dee422-139a-431b-9a3c-0b690e782d25",
+    "weightGrams": 500
+  },
+  {
+    "id": "3709f0bb-5504-4036-8c5b-5a29fe1cde09",
+    "name": "Il Primo Mango",
+    "localizedNames": {
+      "ru": "Иль Примо Манго",
+      "hy": "Իլ Պրիմո մանգո"
+    },
+    "category": "drink",
+    "priceAmd": 700,
+    "imageAsset": "assets/images/3709f0bb-5504-4036-8c5b-5a29fe1cde09.webp",
+    "sourceUrl": "https://kimono.am/menu/3709f0bb-5504-4036-8c5b-5a29fe1cde09",
+    "weightGrams": 200
+  },
+  {
+    "id": "248d992a-5895-4d82-a1f1-4bd53c5938e5",
+    "name": "Il Primo Pineapple",
+    "localizedNames": {
+      "ru": "Иль Примо Ананас",
+      "hy": "Il Primo արքայախնձորի"
+    },
+    "category": "drink",
+    "priceAmd": 700,
+    "imageAsset": "assets/images/248d992a-5895-4d82-a1f1-4bd53c5938e5.webp",
+    "sourceUrl": "https://kimono.am/menu/248d992a-5895-4d82-a1f1-4bd53c5938e5",
+    "weightGrams": 200
+  },
+  {
+    "id": "f8d60b66-c80d-4efc-b486-2a826ef39250",
+    "name": "Bjni Mineral Water",
+    "localizedNames": {
+      "ru": "Минеральная вода Бжни",
+      "hy": "Հանքային ջուր Բջնի"
+    },
+    "category": "drink",
+    "priceAmd": 400,
+    "imageAsset": "assets/images/f8d60b66-c80d-4efc-b486-2a826ef39250.webp",
+    "sourceUrl": "https://kimono.am/menu/f8d60b66-c80d-4efc-b486-2a826ef39250",
+    "weightGrams": 500
+  },
+  {
+    "id": "ae3c73f3-79b1-479a-9b55-b4c96af669ba",
+    "name": "Il Primo Cherry",
+    "localizedNames": {
+      "ru": "Иль Примо Вишня",
+      "hy": "Իլ Պրիմո բալի"
+    },
+    "category": "drink",
+    "priceAmd": 700,
+    "imageAsset": "assets/images/ae3c73f3-79b1-479a-9b55-b4c96af669ba.webp",
+    "sourceUrl": "https://kimono.am/menu/ae3c73f3-79b1-479a-9b55-b4c96af669ba",
+    "weightGrams": 200
+  },
+  {
+    "id": "8a99a0a9-f608-445b-8f68-68921ad76a33",
+    "name": "Fanta Exotic",
+    "localizedNames": {
+      "ru": "Фанта Экзотик",
+      "hy": "Ֆանտա Էկզոտիկ"
+    },
+    "category": "drink",
+    "priceAmd": 550,
+    "imageAsset": "assets/images/8a99a0a9-f608-445b-8f68-68921ad76a33.webp",
+    "sourceUrl": "https://kimono.am/menu/8a99a0a9-f608-445b-8f68-68921ad76a33",
+    "weightGrams": 500
+  },
+  {
+    "id": "6567022b-6d39-4192-9adc-b28a0e4c7bef",
+    "name": "Coca-Cola Zero",
+    "localizedNames": {
+      "ru": "Кока-Кола Зеро",
+      "hy": "Կոկա-Կոլա Զերո"
+    },
+    "category": "drink",
+    "priceAmd": 500,
+    "imageAsset": "assets/images/6567022b-6d39-4192-9adc-b28a0e4c7bef.webp",
+    "sourceUrl": "https://kimono.am/menu/6567022b-6d39-4192-9adc-b28a0e4c7bef",
+    "weightGrams": 500
+  },
+  {
+    "id": "53621b6e-7270-4f31-8741-75734bbae89b",
+    "name": "Il Primo Orange",
+    "localizedNames": {
+      "ru": "Иль Примо Апельсин",
+      "hy": "Իլ Պրիմո նարնջի"
+    },
+    "category": "drink",
+    "priceAmd": 700,
+    "imageAsset": "assets/images/53621b6e-7270-4f31-8741-75734bbae89b.webp",
+    "sourceUrl": "https://kimono.am/menu/53621b6e-7270-4f31-8741-75734bbae89b",
+    "weightGrams": 200
+  },
+  {
+    "id": "cd90a12b-36a6-4fda-80e7-315c541b41c3",
+    "name": "Noy Water",
+    "localizedNames": {
+      "ru": "Вода Ной",
+      "hy": "Ջուր Նոյ"
+    },
+    "category": "drink",
+    "priceAmd": 400,
+    "imageAsset": "assets/images/cd90a12b-36a6-4fda-80e7-315c541b41c3.webp",
+    "sourceUrl": "https://kimono.am/menu/cd90a12b-36a6-4fda-80e7-315c541b41c3",
+    "weightGrams": 500
+  },
+  {
+    "id": "d4fdc0dd-552a-4b13-b27d-8b0b26d0a0a2",
+    "name": "Dobry Multifruit",
+    "localizedNames": {
+      "ru": "Добрый Мультифрукт",
+      "hy": "Դոբրի մուլտիֆրուկտ"
+    },
+    "category": "drink",
+    "priceAmd": 600,
+    "imageAsset": "assets/images/d4fdc0dd-552a-4b13-b27d-8b0b26d0a0a2.webp",
+    "sourceUrl": "https://kimono.am/menu/d4fdc0dd-552a-4b13-b27d-8b0b26d0a0a2",
+    "weightGrams": 300
+  },
+  {
+    "id": "da88abed-7996-45fe-9336-53c70ff3925e",
+    "name": "Dobry Orange",
+    "localizedNames": {
+      "ru": "Добрый Апельсин",
+      "hy": "Դոբրի նարինջ"
+    },
+    "category": "drink",
+    "priceAmd": 600,
+    "imageAsset": "assets/images/da88abed-7996-45fe-9336-53c70ff3925e.webp",
+    "sourceUrl": "https://kimono.am/menu/da88abed-7996-45fe-9336-53c70ff3925e",
+    "weightGrams": 300
+  },
+  {
+    "id": "88f7c282-1bfe-403e-80cf-9582984c33be",
+    "name": "Fanta 500 ml",
+    "localizedNames": {
+      "ru": "Фанта 500 мл",
+      "hy": "Ֆանտա 500 մլ"
+    },
+    "category": "drink",
+    "priceAmd": 500,
+    "imageAsset": "assets/images/88f7c282-1bfe-403e-80cf-9582984c33be.webp",
+    "sourceUrl": "https://kimono.am/menu/88f7c282-1bfe-403e-80cf-9582984c33be",
+    "weightGrams": 500
+  },
+  {
+    "id": "27438d07-8b47-40db-b25d-6cd2bac702f2",
+    "name": "Dobry Apple",
+    "localizedNames": {
+      "ru": "Добрый Яблоко",
+      "hy": "Դոբրի խնձոր"
+    },
+    "category": "drink",
+    "priceAmd": 600,
+    "imageAsset": "assets/images/27438d07-8b47-40db-b25d-6cd2bac702f2.webp",
+    "sourceUrl": "https://kimono.am/menu/27438d07-8b47-40db-b25d-6cd2bac702f2",
+    "weightGrams": 300
+  },
+  {
+    "id": "2657a2aa-fd78-4c04-85cb-dfe65e9b50f8",
+    "name": "Bonaqua Still Water",
+    "localizedNames": {
+      "ru": "Вода Бонаква негазированная",
+      "hy": "Ջուր Բոնակվա չգազավորված"
+    },
+    "category": "drink",
+    "priceAmd": 400,
+    "imageAsset": "assets/images/2657a2aa-fd78-4c04-85cb-dfe65e9b50f8.webp",
+    "sourceUrl": "https://kimono.am/menu/2657a2aa-fd78-4c04-85cb-dfe65e9b50f8",
+    "weightGrams": 500
+  },
+  {
+    "id": "064179a5-8de5-49be-918f-8d7db2322750",
+    "name": "Aragats Still Water",
+    "localizedNames": {
+      "ru": "Вода Арагац негазированная",
+      "hy": "Ջուր Արագած չգազավորված"
+    },
+    "category": "drink",
+    "priceAmd": 350,
+    "imageAsset": "assets/images/064179a5-8de5-49be-918f-8d7db2322750.webp",
+    "sourceUrl": "https://kimono.am/menu/064179a5-8de5-49be-918f-8d7db2322750",
+    "weightGrams": 500
+  },
+  {
+    "id": "433b83ab-6517-4946-bbeb-e73862afe8cf",
+    "name": "Burn",
+    "localizedNames": {
+      "ru": "Burn",
+      "hy": "Burn"
+    },
+    "category": "drink",
+    "priceAmd": 750,
+    "imageAsset": "assets/images/433b83ab-6517-4946-bbeb-e73862afe8cf.webp",
+    "sourceUrl": "https://kimono.am/menu/433b83ab-6517-4946-bbeb-e73862afe8cf",
+    "weightGrams": 250
+  },
+  {
+    "id": "72dd07b1-a2ee-432c-a179-58e6c12c1a5b",
+    "name": "Sprite 250 ml",
+    "localizedNames": {
+      "ru": "Спрайт 250 мл",
+      "hy": "Սփրայթ 250 մլ"
+    },
+    "category": "drink",
+    "priceAmd": 400,
+    "imageAsset": "assets/images/72dd07b1-a2ee-432c-a179-58e6c12c1a5b.webp",
+    "sourceUrl": "https://kimono.am/menu/72dd07b1-a2ee-432c-a179-58e6c12c1a5b",
+    "weightGrams": 250
+  },
+  {
+    "id": "47c5e282-ade3-4f04-9193-9569bbd193fe",
+    "name": "Noy Grape Lemonade",
+    "localizedNames": {
+      "ru": "Виноградный лимонад Ной",
+      "hy": "Խաղողի լիմոնադ Նոյ"
+    },
+    "category": "drink",
+    "priceAmd": 400,
+    "imageAsset": "assets/images/47c5e282-ade3-4f04-9193-9569bbd193fe.webp",
+    "sourceUrl": "https://kimono.am/menu/47c5e282-ade3-4f04-9193-9569bbd193fe",
+    "weightGrams": 300
+  },
+  {
+    "id": "cd46c921-d7a3-4683-a93b-84bb442caf46",
+    "name": "Pulpy Orange",
+    "localizedNames": {
+      "ru": "Палпи Апельсин",
+      "hy": "Փալփի նարինջ"
+    },
+    "category": "drink",
+    "priceAmd": 600,
+    "imageAsset": "assets/images/cd46c921-d7a3-4683-a93b-84bb442caf46.webp",
+    "sourceUrl": "https://kimono.am/menu/cd46c921-d7a3-4683-a93b-84bb442caf46",
+    "weightGrams": 500
+  },
+  {
+    "id": "de86f896-15d5-4eb3-8313-ede920237692",
+    "name": "Il Primo Apple",
+    "localizedNames": {
+      "ru": "Иль Примо Яблоко",
+      "hy": "Իլ Պրիմո խնձորի"
+    },
+    "category": "drink",
+    "priceAmd": 700,
+    "imageAsset": "assets/images/de86f896-15d5-4eb3-8313-ede920237692.webp",
+    "sourceUrl": "https://kimono.am/menu/de86f896-15d5-4eb3-8313-ede920237692",
+    "weightGrams": 200
+  },
+  {
+    "id": "0a05e8de-27d9-4d48-833e-0c825d7534ea",
+    "name": "Il Primo Grapefruit",
+    "localizedNames": {
+      "ru": "Иль Примо Грейпфрут",
+      "hy": "Իլ Պրիմո թուրինջ"
+    },
+    "category": "drink",
+    "priceAmd": 700,
+    "imageAsset": "assets/images/0a05e8de-27d9-4d48-833e-0c825d7534ea.webp",
+    "sourceUrl": "https://kimono.am/menu/0a05e8de-27d9-4d48-833e-0c825d7534ea",
+    "weightGrams": 200
+  },
+  {
+    "id": "0231a1f1-cffe-42ea-b4ae-c5f24ac1b929",
+    "name": "Fanta 250 ml",
+    "localizedNames": {
+      "ru": "Фанта 250 мл",
+      "hy": "Ֆանտա 250 մլ"
+    },
+    "category": "drink",
+    "priceAmd": 400,
+    "imageAsset": "assets/images/0231a1f1-cffe-42ea-b4ae-c5f24ac1b929.webp",
+    "sourceUrl": "https://kimono.am/menu/0231a1f1-cffe-42ea-b4ae-c5f24ac1b929",
+    "weightGrams": 250
+  },
+  {
+    "id": "34a38056-b4ed-41cb-b23e-0c17f3c5ab73",
+    "name": "Cheese Sticks",
+    "localizedNames": {
+      "ru": "Сырные палочки",
+      "hy": "Պանրային ձողիկներ"
+    },
+    "category": "hotDish",
+    "priceAmd": 2600,
+    "imageAsset": "assets/images/34a38056-b4ed-41cb-b23e-0c17f3c5ab73.webp",
+    "sourceUrl": "https://kimono.am/menu/34a38056-b4ed-41cb-b23e-0c17f3c5ab73",
+    "weightGrams": 500
+  },
+  {
+    "id": "5d598249-4272-4a19-afea-e349c82088c6",
+    "name": "Ebi Teriyaki",
+    "localizedNames": {
+      "ru": "Эби терияки",
+      "hy": "Էբի թերեյակի"
+    },
+    "category": "hotDish",
+    "priceAmd": 6000,
+    "imageAsset": "assets/images/5d598249-4272-4a19-afea-e349c82088c6.webp",
+    "sourceUrl": "https://kimono.am/menu/5d598249-4272-4a19-afea-e349c82088c6",
+    "weightGrams": 300
+  },
+  {
+    "id": "75fff93b-a8dc-4194-ad9b-6614cb1828cd",
+    "name": "Unaju",
+    "localizedNames": {
+      "ru": "Унадзю",
+      "hy": "Ունաջու"
+    },
+    "category": "hotDish",
+    "priceAmd": 4500,
+    "imageAsset": "assets/images/75fff93b-a8dc-4194-ad9b-6614cb1828cd.webp",
+    "sourceUrl": "https://kimono.am/menu/75fff93b-a8dc-4194-ad9b-6614cb1828cd",
+    "weightGrams": 280
+  },
+  {
+    "id": "7f8a33cc-4f05-4535-8fed-7e39e7932ffe",
+    "name": "Shrimp Tempura",
+    "localizedNames": {
+      "ru": "Темпура с креветками",
+      "hy": "Մանրաձովախեցգետնի տեմպուրա"
+    },
+    "category": "hotDish",
+    "priceAmd": 6000,
+    "imageAsset": "assets/images/7f8a33cc-4f05-4535-8fed-7e39e7932ffe.webp",
+    "sourceUrl": "https://kimono.am/menu/7f8a33cc-4f05-4535-8fed-7e39e7932ffe",
+    "weightGrams": 400
+  },
+  {
+    "id": "818a4882-18cb-4bcd-9df7-d314fb8d04b2",
+    "name": "Salmon Teriyaki",
+    "localizedNames": {
+      "ru": "Лосось терияки",
+      "hy": "Սաղմոն թերեյակի"
+    },
+    "category": "hotDish",
+    "priceAmd": 5000,
+    "imageAsset": "assets/images/818a4882-18cb-4bcd-9df7-d314fb8d04b2.webp",
+    "sourceUrl": "https://kimono.am/menu/818a4882-18cb-4bcd-9df7-d314fb8d04b2",
+    "weightGrams": 300
+  },
+  {
+    "id": "a93d0d89-1636-44c4-ac5c-d88c3c9c752b",
+    "name": "French Fries",
+    "localizedNames": {
+      "ru": "Картофель фри",
+      "hy": "Կարտոֆիլ ֆրի"
+    },
+    "category": "hotDish",
+    "priceAmd": 1000,
+    "imageAsset": "assets/images/a93d0d89-1636-44c4-ac5c-d88c3c9c752b.webp",
+    "sourceUrl": "https://kimono.am/menu/a93d0d89-1636-44c4-ac5c-d88c3c9c752b",
+    "weightGrams": 200
+  },
+  {
+    "id": "b12688d0-af07-4e70-867b-cfac41dca43d",
+    "name": "Shrimp Popcorn",
+    "localizedNames": {
+      "ru": "Попкорн из креветок",
+      "hy": "Մանրաձովախեցգետնի պոպկորն"
+    },
+    "category": "hotDish",
+    "priceAmd": 6000,
+    "imageAsset": "assets/images/b12688d0-af07-4e70-867b-cfac41dca43d.webp",
+    "sourceUrl": "https://kimono.am/menu/b12688d0-af07-4e70-867b-cfac41dca43d",
+    "weightGrams": 400
+  },
+  {
+    "id": "df6c3abd-b29a-489a-a6ba-d595270e096e",
+    "name": "Crispy Chicken Wings",
+    "localizedNames": {
+      "ru": "Хрустящие куриные крылышки",
+      "hy": "Խրթխրթան հավի թևիկներ"
+    },
+    "category": "hotDish",
+    "priceAmd": 3000,
+    "imageAsset": "assets/images/df6c3abd-b29a-489a-a6ba-d595270e096e.webp",
+    "sourceUrl": "https://kimono.am/menu/df6c3abd-b29a-489a-a6ba-d595270e096e",
+    "weightGrams": 350
+  },
+  {
+    "id": "8f984de0-8a99-4897-a5e1-d99dc454152e",
+    "name": "Unagi Sashimi",
+    "localizedNames": {
+      "ru": "Сашими унаги",
+      "hy": "Սաշիմի ունագի"
+    },
+    "category": "sashimi",
+    "priceAmd": 6500,
+    "imageAsset": "assets/images/8f984de0-8a99-4897-a5e1-d99dc454152e.webp",
+    "sourceUrl": "https://kimono.am/menu/8f984de0-8a99-4897-a5e1-d99dc454152e",
+    "weightGrams": 170
+  },
+  {
+    "id": "29e113f0-d9d2-41d6-836f-fbdfcd2be681",
+    "name": "Sashimi Trio",
+    "localizedNames": {
+      "ru": "Сашими Трио",
+      "hy": "Սաշիմի Տրիո"
+    },
+    "category": "sashimi",
+    "priceAmd": 15000,
+    "imageAsset": "assets/images/29e113f0-d9d2-41d6-836f-fbdfcd2be681.webp",
+    "sourceUrl": "https://kimono.am/menu/29e113f0-d9d2-41d6-836f-fbdfcd2be681",
+    "weightGrams": 510
+  },
+  {
+    "id": "8d6e7958-44f4-44a3-9bc8-ca3500454245",
+    "name": "Tuna Sashimi",
+    "localizedNames": {
+      "ru": "Сашими с тунцом",
+      "hy": "Սաշիմի թունա"
+    },
+    "category": "sashimi",
+    "priceAmd": 6000,
+    "imageAsset": "assets/images/8d6e7958-44f4-44a3-9bc8-ca3500454245.webp",
+    "sourceUrl": "https://kimono.am/menu/8d6e7958-44f4-44a3-9bc8-ca3500454245",
+    "weightGrams": 170
+  },
+  {
+    "id": "df40307e-ad83-4977-ae5a-01b61fa36a5b",
+    "name": "Ebi Sashimi",
+    "localizedNames": {
+      "ru": "Сашими эби",
+      "hy": "Սաշիմի էբի"
+    },
+    "category": "sashimi",
+    "priceAmd": 6000,
+    "imageAsset": "assets/images/df40307e-ad83-4977-ae5a-01b61fa36a5b.webp",
+    "sourceUrl": "https://kimono.am/menu/df40307e-ad83-4977-ae5a-01b61fa36a5b",
+    "weightGrams": 170
+  },
+  {
+    "id": "e9eb6824-38fa-4b7b-8d4d-7d174cd1c074",
+    "name": "Sake Sashimi",
+    "localizedNames": {
+      "ru": "Сашими сяке",
+      "hy": "Սաշիմի Սյակե"
+    },
+    "category": "sashimi",
+    "priceAmd": 6000,
+    "imageAsset": "assets/images/e9eb6824-38fa-4b7b-8d4d-7d174cd1c074.webp",
+    "sourceUrl": "https://kimono.am/menu/e9eb6824-38fa-4b7b-8d4d-7d174cd1c074",
+    "weightGrams": 170
+  },
+  {
+    "id": "ccb1769c-2e77-444a-ab54-7b28f8de32ff",
+    "name": "Shrimp Caesar",
+    "localizedNames": {
+      "ru": "Цезарь с креветками",
+      "hy": "Կեսար մանրածովախեցգետնով"
+    },
+    "category": "salad",
+    "priceAmd": 4000,
+    "imageAsset": "assets/images/ccb1769c-2e77-444a-ab54-7b28f8de32ff.webp",
+    "sourceUrl": "https://kimono.am/menu/ccb1769c-2e77-444a-ab54-7b28f8de32ff",
+    "weightGrams": 250
+  },
+  {
+    "id": "2477f7b3-c7c2-4c89-bb71-b39222e98b53",
+    "name": "Chuka",
+    "localizedNames": {
+      "ru": "Чука",
+      "hy": "Չուկա"
+    },
+    "category": "salad",
+    "priceAmd": 1800,
+    "imageAsset": "assets/images/2477f7b3-c7c2-4c89-bb71-b39222e98b53.webp",
+    "sourceUrl": "https://kimono.am/menu/2477f7b3-c7c2-4c89-bb71-b39222e98b53",
+    "weightGrams": 150
+  },
+  {
+    "id": "eb0da87c-8dcd-4b8a-a10b-eed0b8d99c9e",
+    "name": "Greek",
+    "localizedNames": {
+      "ru": "Греческий",
+      "hy": "Հունական"
+    },
+    "category": "salad",
+    "priceAmd": 2300,
+    "imageAsset": "assets/images/eb0da87c-8dcd-4b8a-a10b-eed0b8d99c9e.webp",
+    "sourceUrl": "https://kimono.am/menu/eb0da87c-8dcd-4b8a-a10b-eed0b8d99c9e",
+    "weightGrams": 200
+  },
+  {
+    "id": "50c3afda-7260-4726-8558-913b297a4df5",
+    "name": "Summer",
+    "localizedNames": {
+      "ru": "Летний",
+      "hy": "Ամառային"
+    },
+    "category": "salad",
+    "priceAmd": 1500,
+    "imageAsset": "assets/images/50c3afda-7260-4726-8558-913b297a4df5.webp",
+    "sourceUrl": "https://kimono.am/menu/50c3afda-7260-4726-8558-913b297a4df5",
+    "weightGrams": 150
+  },
+  {
+    "id": "39699e1e-ff2b-4d6f-b168-73ebb3d45d43",
+    "name": "Chicken Caesar",
+    "localizedNames": {
+      "ru": "Цезарь с курицей",
+      "hy": "Կեսար հավով"
+    },
+    "category": "salad",
+    "priceAmd": 3000,
+    "imageAsset": "assets/images/39699e1e-ff2b-4d6f-b168-73ebb3d45d43.webp",
+    "sourceUrl": "https://kimono.am/menu/39699e1e-ff2b-4d6f-b168-73ebb3d45d43",
+    "weightGrams": 250
+  }
+]

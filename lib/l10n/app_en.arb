@@ -1,0 +1,147 @@
+{
+  "@@locale": "en",
+  "showcase": "Home",
+  "menu": "Menu",
+  "cart": "Cart",
+  "language": "App language",
+  "location": "Yerevan",
+  "viewMenu": "View menu",
+  "menuEmpty": "No dishes in this category.",
+  "cartEmpty": "Your cart is empty",
+  "menuError": "Could not load the menu.",
+  "retry": "Try again",
+  "rolls": "Rolls",
+  "sets": "Sets",
+  "allDishes": "All",
+  "moreDishes": "More to try",
+  "addToCart": "Add",
+  "removeOne": "Remove one",
+  "foodSubtotal": "Food subtotal",
+  "cartCount": "Cart: {count}",
+  "@cartCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fulfillment": "Order method",
+  "delivery": "Delivery",
+  "pickup": "Pickup",
+  "deliveryAddress": "Delivery address",
+  "pickupAddress": "164 Khorenatsi Street, Yerevan",
+  "addressRequired": "Enter your delivery address.",
+  "payment": "Payment",
+  "card": "By card",
+  "cardToCourier": "Card to courier",
+  "cash": "Cash",
+  "cutlery": "Cutlery for how many people?",
+  "moreCutlery": "More people",
+  "lessCutlery": "Fewer people",
+  "whenReady": "When should it be ready?",
+  "asap": "As soon as possible",
+  "scheduled": "Schedule",
+  "chooseTime": "Choose date and time",
+  "yerevanTime": "Yerevan time · 12:00–00:00",
+  "invalidTime": "Choose a future time during opening hours, from noon to midnight.",
+  "orderNote": "Order notes",
+  "total": "Total",
+  "priceFrom": "from {price}",
+  "@priceFrom": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "submitting": "Placing order…",
+  "orderConfirmed": "Order complete",
+  "orderFailed": "Could not complete the order. Try again.",
+  "addressHint": "Street, building, apartment",
+  "noteHint": "For example, call at the entrance",
+  "checkout": "Checkout",
+  "placeOrder": "Place order",
+  "more": "More",
+  "account": "Account",
+  "orderHistory": "Order history",
+  "orderHistoryEmpty": "You haven’t placed any orders yet.",
+  "orderHistoryUnavailable": "Could not load your order history.",
+  "contacts": "Contacts and map",
+  "documents": "Documents",
+  "signIn": "Sign in",
+  "signOut": "Sign out",
+  "register": "Register",
+  "createAccount": "Create account",
+  "phone": "Phone number",
+  "optionalName": "Name (optional)",
+  "invalidPhone": "Enter a phone number with 7 to 15 digits.",
+  "privacyPolicy": "Privacy policy",
+  "dataConsent": "Consent to data processing",
+  "privacyBody": "This version uses the phone number and optional name to display your account. The delivery address and comment are used to check the order and are held in memory during the session. Order summaries are stored on this device and linked to the phone number. No account or order data is sent to the restaurant. Signing out ends the account session. Opening the map loads map imagery from OpenStreetMap servers.",
+  "consentBody": "By checking this box, I allow the app to use my phone number and optional name for the account session, the address and comment to check the order, and my phone number to link the order history on this device. I can end the session by signing out.",
+  "close": "Close",
+  "back": "Back",
+  "openMap": "Open map",
+  "actionUnavailable": "Could not open the link.",
+  "productUnavailable": "This item is unavailable.",
+  "description": "Description",
+  "nutrition": "Nutrition",
+  "weight": "Weight",
+  "calories": "Energy",
+  "protein": "Protein",
+  "fat": "Fat",
+  "carbs": "Carbohydrates",
+  "grams": "g",
+  "kcal": "kcal",
+  "notSpecified": "Not specified",
+  "bannerNumber": "Slide {index}",
+  "@bannerNumber": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "orderDetails": "Order details",
+  "orderItems": "Items",
+  "repeatOrder": "Repeat order",
+  "reorderUnavailable": "These items are no longer on the menu.",
+  "partialReorder": "Available items added. Some items are no longer on the menu.",
+  "moreOrderItems": "More items: {count}",
+  "confirmTime": "Done",
+  "exampleNutrition": "* Example values per 100 g. Actual nutrition may vary.",
+  "@moreOrderItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pizza": "Pizza",
+  "sushi": "Gunkan & Sushi",
+  "premiumRolls": "Premium Rolls",
+  "wok": "Wok",
+  "poke": "Poke",
+  "sauces": "Sauces",
+  "drinks": "Drinks",
+  "hotDishes": "Hot Dishes",
+  "sashimi": "Sashimi",
+  "salads": "Salads",
+  "portionPieces": "{count} pcs",
+  "minimumDeliveryOrder": "Minimum delivery order: {amount}.",
+  "loadMore": "Show more",
+  "@portionPieces": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@minimumDeliveryOrder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  }
+}
