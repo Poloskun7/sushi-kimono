@@ -173,6 +173,7 @@ void main() {
     );
     expect(deliveryChoice.width, closeTo(pickupChoice.width, 0.1));
     expect(deliveryChoice.top, pickupChoice.top);
+    expect(deliveryChoice.height, pickupChoice.height);
   });
 
   testWidgets('opens the Cupertino wheel and confirms a scheduled time', (
@@ -251,6 +252,13 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Ստացման եղանակ'), findsOneWidget);
     expect(find.text('Քանի՞ անձի համար սպասք դնել'), findsOneWidget);
+    final choices = find.byType(ChoiceChip);
+    for (var index = 0; index < choices.evaluate().length; index += 2) {
+      final first = tester.getRect(choices.at(index));
+      final second = tester.getRect(choices.at(index + 1));
+      expect(first.height, second.height);
+      expect(first.top, second.top);
+    }
     expect(tester.takeException(), isNull);
   });
 
