@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../l10n/generated/app_localizations.dart';
 import '../core/ui/kimono_page.dart';
+import '../core/ui/kimono_choice.dart';
 import '../core/ui/kimono_panel.dart';
 import 'legal_document.dart';
 import 'session_cubit.dart';
@@ -60,21 +61,17 @@ class _AuthScreenState extends State<AuthScreen> {
             spacing: 8,
             children: [
               Expanded(
-                child: ChoiceChip(
-                  label: Center(
-                    child: Text(strings.signIn, textAlign: TextAlign.center),
-                  ),
+                child: KimonoChoice(
+                  label: strings.signIn,
                   selected: !_register,
-                  onSelected: (_) => setState(() => _register = false),
+                  onSelected: () => setState(() => _register = false),
                 ),
               ),
               Expanded(
-                child: ChoiceChip(
-                  label: Center(
-                    child: Text(strings.register, textAlign: TextAlign.center),
-                  ),
+                child: KimonoChoice(
+                  label: strings.register,
                   selected: _register,
-                  onSelected: (_) => setState(() => _register = true),
+                  onSelected: () => setState(() => _register = true),
                 ),
               ),
             ],

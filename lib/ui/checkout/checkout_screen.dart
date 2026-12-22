@@ -13,6 +13,7 @@ import '../cart/cubit/cart_cubit.dart';
 import '../core/ui/item_stepper.dart';
 import '../core/ui/money_text.dart';
 import '../core/ui/kimono_page.dart';
+import '../core/ui/kimono_choice.dart';
 import '../core/ui/kimono_panel.dart';
 import '../core/ui/order_text.dart';
 import 'ready_time_picker.dart';
@@ -475,17 +476,10 @@ class _Options<T extends Enum> extends StatelessWidget {
             children: [
               for (final entry in labels.entries)
                 Expanded(
-                  child: ChoiceChip(
-                    label: SizedBox(
-                      width: double.infinity,
-                      child: Text(entry.value, textAlign: TextAlign.center),
-                    ),
+                  child: KimonoChoice(
+                    label: entry.value,
                     selected: value == entry.key,
-                    onSelected: (_) => onChanged(entry.key),
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 4,
-                      vertical: 8,
-                    ),
+                    onSelected: () => onChanged(entry.key),
                   ),
                 ),
             ],
