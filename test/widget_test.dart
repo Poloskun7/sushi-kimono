@@ -1,8 +1,10 @@
+import 'package:flutter/rendering.dart';
 import 'package:cupertino_ui/cupertino_ui.dart' show CupertinoDatePicker;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sushi_kimono/data/repositories/asset_menu_repository.dart';
 import 'package:sushi_kimono/domain/models/cart.dart';
+import 'package:sushi_kimono/ui/core/ui/kimono_choice.dart';
 import 'package:sushi_kimono/domain/models/checkout_draft.dart';
 import 'package:sushi_kimono/domain/models/menu_item.dart';
 import 'package:sushi_kimono/domain/models/order_summary.dart';
@@ -78,20 +80,20 @@ void main() {
       final repository = _RecordingOrders();
       await pumpCheckout(tester, repository);
 
-      final cardToCourier = find.widgetWithText(ChoiceChip, 'Картой курьеру');
-      final card = find.widgetWithText(ChoiceChip, 'Картой');
-      final cash = find.widgetWithText(ChoiceChip, 'Наличными');
+      final cardToCourier = find.widgetWithText(KimonoChoice, 'Картой курьеру');
+      final card = find.widgetWithText(KimonoChoice, 'Картой');
+      final cash = find.widgetWithText(KimonoChoice, 'Наличными');
       final isPickup = fulfillment == Fulfillment.pickup;
 
-      expect(tester.widget<ChoiceChip>(cardToCourier).selected, isTrue);
+      expect(tester.widget<KimonoChoice>(cardToCourier).selected, isTrue);
       if (isPickup) {
-        final pickup = find.widgetWithText(ChoiceChip, 'Самовывоз');
+        final pickup = find.widgetWithText(KimonoChoice, 'Самовывоз');
         await tester.ensureVisible(pickup);
         await tester.pumpAndSettle();
         await tester.tap(pickup);
         await tester.pumpAndSettle();
         expect(find.byKey(const ValueKey('delivery-address')), findsNothing);
-        expect(tester.widget<ChoiceChip>(card).selected, isTrue);
+        expect(tester.widget<KimonoChoice>(card).selected, isTrue);
         expect(cardToCourier, findsNothing);
       } else {
         expect(card, findsNothing);
@@ -107,7 +109,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(cash);
       await tester.pumpAndSettle();
-      expect(tester.widget<ChoiceChip>(cash).selected, isTrue);
+      expect(tester.widget<KimonoChoice>(cash).selected, isTrue);
 
       await submitOrder(tester);
       expect(find.text('Заказ оформлен'), findsOneWidget);
@@ -166,10 +168,10 @@ void main() {
       expect(panels[index].right, panels[0].right);
     }
     final deliveryChoice = tester.getRect(
-      find.widgetWithText(ChoiceChip, 'Доставка'),
+      find.widgetWithText(KimonoChoice, 'Доставка'),
     );
     final pickupChoice = tester.getRect(
-      find.widgetWithText(ChoiceChip, 'Самовывоз'),
+      find.widgetWithText(KimonoChoice, 'Самовывоз'),
     );
     expect(deliveryChoice.width, closeTo(pickupChoice.width, 0.1));
     expect(deliveryChoice.top, pickupChoice.top);
@@ -180,7 +182,7 @@ void main() {
     tester,
   ) async {
     await pumpCheckout(tester, _RecordingOrders());
-    final scheduled = find.widgetWithText(ChoiceChip, 'Ко времени');
+    final scheduled = find.widgetWithText(KimonoChoice, 'Ко времени');
     await tester.ensureVisible(scheduled);
     await tester.pumpAndSettle();
     await tester.tap(scheduled);
@@ -252,12 +254,19 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Ստացման եղանակ'), findsOneWidget);
     expect(find.text('Քանի՞ անձի համար սպասք դնել'), findsOneWidget);
-    final choices = find.byType(ChoiceChip);
+    final choices = find.byType(KimonoChoice);
     for (var index = 0; index < choices.evaluate().length; index += 2) {
       final first = tester.getRect(choices.at(index));
       final second = tester.getRect(choices.at(index + 1));
       expect(first.height, second.height);
       expect(first.top, second.top);
+      for (final choice in [choices.at(index), choices.at(index + 1)]) {
+        final label = find.descendant(of: choice, matching: find.byType(Text));
+        expect(
+          tester.renderObject<RenderParagraph>(label).didExceedMaxLines,
+          isFalse,
+        );
+      }
     }
     expect(tester.takeException(), isNull);
   });
@@ -266,10 +275,10 @@ void main() {
     tester,
   ) async {
     await pumpCheckout(tester, _RecordingOrders());
-    final delivery = find.widgetWithText(ChoiceChip, 'Доставка');
+    final delivery = find.widgetWithText(KimonoChoice, 'Доставка');
     final address = find.byKey(const ValueKey('delivery-address'));
     expect(find.text('Оформление заказа'), findsOneWidget);
-    expect(tester.widget<ChoiceChip>(delivery).selected, isTrue);
+    expect(tester.widget<KimonoChoice>(delivery).selected, isTrue);
     final theme = Theme.of(tester.element(delivery));
     expect(theme.chipTheme.selectedColor, const Color(0xFFF9E0DB));
     final textColor = theme.chipTheme.labelStyle!.color! as WidgetStateColor;
@@ -348,7 +357,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('Личный кабинет'));
       await tester.pumpAndSettle();
-      await tester.tap(find.widgetWithText(ChoiceChip, 'Регистрация'));
+      await tester.tap(find.widgetWithText(KimonoChoice, 'Регистрация'));
       await tester.pumpAndSettle();
       await tester.enterText(
         find.byKey(const ValueKey('account-phone')),
