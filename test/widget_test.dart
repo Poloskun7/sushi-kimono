@@ -139,27 +139,40 @@ void main() {
     });
   }
 
-  testWidgets('uses equal gaps between the checkout sections', (tester) async {
+  testWidgets('aligns grouped checkout sections and paired controls', (
+    tester,
+  ) async {
     await pumpCheckout(tester, _RecordingOrders());
+    Finder panelFor(String title) => find
+        .ancestor(of: find.text(title), matching: find.byType(KimonoPanel))
+        .first;
+    final delivery = panelFor('Способ получения');
+    final options = panelFor('Оплата');
+    final summary = find
+        .ancestor(
+          of: find.widgetWithText(FilledButton, 'Оформить заказ'),
+          matching: find.byType(KimonoPanel),
+        )
+        .first;
+    for (final label in ['Приборы на сколько персон?', 'Когда приготовить?']) {
+      expect(tester.getRect(panelFor(label)), tester.getRect(options));
+    }
     final panels = [
-      for (final title in [
-        'Способ получения',
-        'Оплата',
-        'Приборы на сколько персон?',
-        'Когда приготовить?',
-      ])
-        tester.getRect(
-          find
-              .ancestor(
-                of: find.text(title),
-                matching: find.byType(KimonoPanel),
-              )
-              .first,
-        ),
+      for (final panel in [delivery, options, summary]) tester.getRect(panel),
     ];
     for (var index = 1; index < panels.length; index++) {
-      expect(panels[index].top - panels[index - 1].bottom, 10);
+      expect(panels[index].top - panels[index - 1].bottom, 12);
+      expect(panels[index].left, panels[0].left);
+      expect(panels[index].right, panels[0].right);
     }
+    final deliveryChoice = tester.getRect(
+      find.widgetWithText(ChoiceChip, 'Доставка'),
+    );
+    final pickupChoice = tester.getRect(
+      find.widgetWithText(ChoiceChip, 'Самовывоз'),
+    );
+    expect(deliveryChoice.width, closeTo(pickupChoice.width, 0.1));
+    expect(deliveryChoice.top, pickupChoice.top);
   });
 
   testWidgets('opens the Cupertino wheel and confirms a scheduled time', (

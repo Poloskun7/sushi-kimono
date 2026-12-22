@@ -26,17 +26,10 @@ class AccountScreen extends StatelessWidget {
     return KimonoPage(
       maxWidth: 620,
       children: [
-        Align(
-          alignment: AlignmentDirectional.centerStart,
-          child: TextButton.icon(
-            onPressed: () => context.goNamed('more'),
-            icon: const Icon(Icons.arrow_back, size: 18),
-            label: Text(strings.back),
-          ),
-        ),
-        Text(
-          strings.account,
-          style: Theme.of(context).textTheme.headlineMedium,
+        KimonoPageHeading(
+          title: strings.account,
+          backLabel: strings.back,
+          onBack: () => context.goNamed('more'),
         ),
         const SizedBox(height: 16),
         KimonoPanel(

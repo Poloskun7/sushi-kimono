@@ -32,7 +32,7 @@ ThemeData buildKimonoTheme() {
   );
 
   final inputBorder = OutlineInputBorder(
-    borderRadius: BorderRadius.circular(9),
+    borderRadius: BorderRadius.circular(14),
     borderSide: BorderSide(color: colors.outline),
   );
 
@@ -71,7 +71,7 @@ ThemeData buildKimonoTheme() {
       focusedErrorBorder: inputBorder.copyWith(
         borderSide: BorderSide(color: colors.error, width: 2),
       ),
-      contentPadding: const EdgeInsets.all(12),
+      contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
     ),
     textTheme: base.textTheme.copyWith(
       displaySmall: base.textTheme.displaySmall!.copyWith(
@@ -94,11 +94,11 @@ ThemeData buildKimonoTheme() {
       ),
     ),
     filledButtonTheme: FilledButtonThemeData(
-      style: FilledButton.styleFrom(minimumSize: const Size(48, 48)),
+      style: FilledButton.styleFrom(minimumSize: const Size(48, 50)),
     ),
     navigationBarTheme: NavigationBarThemeData(
       backgroundColor: kimonoInputSurface,
-      height: 56,
+      height: 60,
       indicatorColor: Colors.transparent,
       labelTextStyle: WidgetStateProperty.resolveWith(
         (states) => TextStyle(

@@ -19,18 +19,21 @@ class MoreScreen extends StatelessWidget {
     return KimonoPage(
       maxWidth: 620,
       children: [
-        Text(strings.more, style: Theme.of(context).textTheme.headlineMedium),
+        KimonoPageHeading(title: strings.more),
         const SizedBox(height: 16),
         KimonoPanel(
           child: Column(
             children: [
               ListTile(
+                contentPadding: EdgeInsets.zero,
                 leading: const Icon(Icons.person_outline),
                 title: Text(strings.account),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => context.goNamed('account'),
               ),
+              const Divider(height: 1),
               ListTile(
+                contentPadding: EdgeInsets.zero,
                 leading: const Icon(Icons.location_on_outlined),
                 title: Text(strings.contacts),
                 trailing: const Icon(Icons.chevron_right),
@@ -41,14 +44,23 @@ class MoreScreen extends StatelessWidget {
         ),
         const SizedBox(height: 20),
         Text(strings.documents, style: Theme.of(context).textTheme.titleLarge),
-        for (final document in LegalDocument.values)
-          ListTile(
-            contentPadding: EdgeInsets.zero,
-            leading: const Icon(Icons.description_outlined),
-            title: Text(document.title(strings)),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () => document.open(context),
+        const SizedBox(height: 12),
+        KimonoPanel(
+          child: Column(
+            children: [
+              for (final (index, document) in LegalDocument.values.indexed) ...[
+                if (index > 0) const Divider(height: 1),
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.description_outlined),
+                  title: Text(document.title(strings)),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => document.open(context),
+                ),
+              ],
+            ],
           ),
+        ),
       ],
     );
   }
@@ -71,17 +83,10 @@ class ContactsScreen extends StatelessWidget {
     return KimonoPage(
       maxWidth: 620,
       children: [
-        Align(
-          alignment: AlignmentDirectional.centerStart,
-          child: TextButton.icon(
-            onPressed: () => context.goNamed('more'),
-            icon: const Icon(Icons.arrow_back, size: 18),
-            label: Text(strings.back),
-          ),
-        ),
-        Text(
-          strings.contacts,
-          style: Theme.of(context).textTheme.headlineMedium,
+        KimonoPageHeading(
+          title: strings.contacts,
+          backLabel: strings.back,
+          onBack: () => context.goNamed('more'),
         ),
         const SizedBox(height: 16),
         ClipRRect(

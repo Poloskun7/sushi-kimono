@@ -17,9 +17,8 @@ class MenuGrid extends StatelessWidget {
             MediaQuery.textScalerOf(context).scale(16) > 21;
         final wide = constraints.maxWidth > 572;
         final columns = singleColumn ? 1 : (wide ? 3 : 2);
-        final gap = wide ? 16.0 : 9.0;
-        final width = ((constraints.maxWidth - gap * (columns - 1)) / columns)
-            .floorToDouble();
+        final gap = wide ? 16.0 : 12.0;
+        final width = (constraints.maxWidth - gap * (columns - 1)) / columns;
 
         return Wrap(
           spacing: gap,

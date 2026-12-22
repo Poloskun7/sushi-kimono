@@ -33,6 +33,7 @@ class ItemStepper extends StatelessWidget {
     );
     final controls = Row(
       mainAxisSize: MainAxisSize.min,
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
         IconButton(
           style: buttonStyle,
@@ -40,10 +41,14 @@ class ItemStepper extends StatelessWidget {
           onPressed: onRemove,
           icon: const Icon(Icons.remove),
         ),
-        Text(
-          '$quantity',
-          style: Theme.of(context).textTheme.titleMedium!
-              .copyWith(color: foreground),
+        ConstrainedBox(
+          constraints: const BoxConstraints(minWidth: 22),
+          child: Text(
+            '$quantity',
+            textAlign: TextAlign.center,
+            style: Theme.of(context).textTheme.titleMedium!
+                .copyWith(color: foreground),
+          ),
         ),
         IconButton(
           style: buttonStyle,

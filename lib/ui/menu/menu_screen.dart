@@ -34,10 +34,7 @@ class _MenuScreenState extends State<MenuScreen> {
         final hasMore = filtered.length > visible.length;
         return KimonoPage(
           children: [
-            Text(
-              strings.menu,
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
+            KimonoPageHeading(title: strings.menu),
             const SizedBox(height: 12),
             SingleChildScrollView(
               scrollDirection: Axis.horizontal,

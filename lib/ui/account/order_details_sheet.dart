@@ -53,12 +53,12 @@ class _OrderDetailsSheet extends StatelessWidget {
     return SafeArea(
       top: false,
       child: SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+        padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
-          spacing: 14,
+          spacing: 12,
           children: [
-            Text(strings.orderDetails, style: theme.textTheme.headlineMedium),
+            Text(strings.orderDetails, style: theme.textTheme.titleLarge),
             Text(orderDateTime(context, order.placedAt)),
             KimonoPanel(
               child: Column(
@@ -85,18 +85,26 @@ class _OrderDetailsSheet extends StatelessWidget {
                 ],
               ),
             ),
-            Text(strings.orderItems, style: theme.textTheme.titleMedium),
-            for (final item in order.items)
-              _Detail(
-                label: item.nameFor(
-                  Localizations.localeOf(context).languageCode,
-                ),
-                value: item.unitPriceAmd == null
-                    ? '×${item.quantity}'
-                    : '×${item.quantity} · ${formatAmd(context, item.unitPriceAmd! * item.quantity)}',
+            KimonoPanel(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                spacing: 8,
+                children: [
+                  Text(strings.orderItems, style: theme.textTheme.titleMedium),
+                  for (final item in order.items)
+                    _Detail(
+                      label: item.nameFor(
+                        Localizations.localeOf(context).languageCode,
+                      ),
+                      value: item.unitPriceAmd == null
+                          ? '×${item.quantity}'
+                          : '×${item.quantity} · ${formatAmd(context, item.unitPriceAmd! * item.quantity)}',
+                    ),
+                  const Divider(height: 1),
+                  _Detail(label: strings.total, value: amount),
+                ],
               ),
-            const Divider(height: 1),
-            _Detail(label: strings.total, value: amount),
+            ),
             if (menu is MenuUnavailable)
               TextButton(
                 onPressed: context.read<MenuCubit>().load,

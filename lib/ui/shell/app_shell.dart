@@ -18,13 +18,13 @@ class AppShell extends StatelessWidget {
     final cartCount = context.select((CartCubit cubit) => cubit.state.count);
 
     final compact = MediaQuery.sizeOf(context).width <= 620;
-    final logoSize = compact ? 51.0 : 64.0;
+    final logoSize = compact ? 44.0 : 64.0;
 
     return Scaffold(
       appBar: AppBar(
         automaticallyImplyLeading: false,
         backgroundColor: colors.surfaceContainer,
-        toolbarHeight: compact ? 66 : 78,
+        toolbarHeight: compact ? 58 : 78,
         shape: Border(bottom: BorderSide(color: colors.outlineVariant)),
         titleSpacing: 16,
         title: Row(
@@ -60,7 +60,7 @@ class AppShell extends StatelessWidget {
             ),
           ],
         ),
-        actions: const [_LanguagePicker(), SizedBox(width: 12)],
+        actions: const [_LanguagePicker(), SizedBox(width: 16)],
       ),
       body: navigationShell,
       bottomNavigationBar: DecoratedBox(

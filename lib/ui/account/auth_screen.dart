@@ -48,31 +48,32 @@ class _AuthScreenState extends State<AuthScreen> {
     return KimonoPage(
       maxWidth: 480,
       children: [
-        Align(
-          alignment: AlignmentDirectional.centerStart,
-          child: TextButton.icon(
-            onPressed: () => context.goNamed(widget.backTo),
-            icon: const Icon(Icons.arrow_back, size: 18),
-            label: Text(strings.back),
-          ),
-        ),
-        Text(
-          _register ? strings.register : strings.signIn,
-          style: Theme.of(context).textTheme.headlineMedium,
+        KimonoPageHeading(
+          title: _register ? strings.register : strings.signIn,
+          backLabel: strings.back,
+          onBack: () => context.goNamed(widget.backTo),
         ),
         const SizedBox(height: 12),
-        Wrap(
+        Row(
           spacing: 8,
           children: [
-            ChoiceChip(
-              label: Text(strings.signIn),
-              selected: !_register,
-              onSelected: (_) => setState(() => _register = false),
+            Expanded(
+              child: ChoiceChip(
+                label: Center(
+                  child: Text(strings.signIn, textAlign: TextAlign.center),
+                ),
+                selected: !_register,
+                onSelected: (_) => setState(() => _register = false),
+              ),
             ),
-            ChoiceChip(
-              label: Text(strings.register),
-              selected: _register,
-              onSelected: (_) => setState(() => _register = true),
+            Expanded(
+              child: ChoiceChip(
+                label: Center(
+                  child: Text(strings.register, textAlign: TextAlign.center),
+                ),
+                selected: _register,
+                onSelected: (_) => setState(() => _register = true),
+              ),
             ),
           ],
         ),

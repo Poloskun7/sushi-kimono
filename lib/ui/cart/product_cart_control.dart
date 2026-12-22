@@ -27,7 +27,7 @@ class ProductCartControl extends StatelessWidget {
         message: addLabel,
         child: FilledButton.icon(
           style: FilledButton.styleFrom(
-            minimumSize: const Size(0, 44),
+            minimumSize: const Size(0, 48),
             padding: const EdgeInsets.symmetric(horizontal: 12),
           ),
           onPressed: () => cart.add(item),

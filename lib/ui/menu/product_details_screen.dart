@@ -85,7 +85,7 @@ class _ProductBody extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         ClipRRect(
-          borderRadius: BorderRadius.circular(18),
+          borderRadius: BorderRadius.circular(16),
           child: AspectRatio(
             aspectRatio: 1.6,
             child: Image.asset(
@@ -95,12 +95,12 @@ class _ProductBody extends StatelessWidget {
             ),
           ),
         ),
-        const SizedBox(height: 16),
+        const SizedBox(height: 12),
         Text(
           item.nameFor(Localizations.localeOf(context).languageCode),
           style: theme.textTheme.headlineMedium,
         ),
-        const SizedBox(height: 16),
+        const SizedBox(height: 12),
         Text(strings.description, style: theme.textTheme.titleMedium),
         const SizedBox(height: 4),
         Text(
@@ -108,7 +108,7 @@ class _ProductBody extends StatelessWidget {
               ? category
               : '$category · ${strings.portionPieces(pieces)}',
         ),
-        const SizedBox(height: 16),
+        const SizedBox(height: 12),
         KimonoPanel(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -159,11 +159,8 @@ class _ProductBody extends StatelessWidget {
             ],
           ),
         ),
-        const SizedBox(height: 16),
-        Align(
-          alignment: AlignmentDirectional.centerStart,
-          child: ProductCartControl(item: item),
-        ),
+        const SizedBox(height: 12),
+        ProductCartControl(item: item),
       ],
     );
   }
