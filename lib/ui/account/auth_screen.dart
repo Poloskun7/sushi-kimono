@@ -54,28 +54,31 @@ class _AuthScreenState extends State<AuthScreen> {
           onBack: () => context.goNamed(widget.backTo),
         ),
         const SizedBox(height: 12),
-        Row(
-          spacing: 8,
-          children: [
-            Expanded(
-              child: ChoiceChip(
-                label: Center(
-                  child: Text(strings.signIn, textAlign: TextAlign.center),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            spacing: 8,
+            children: [
+              Expanded(
+                child: ChoiceChip(
+                  label: Center(
+                    child: Text(strings.signIn, textAlign: TextAlign.center),
+                  ),
+                  selected: !_register,
+                  onSelected: (_) => setState(() => _register = false),
                 ),
-                selected: !_register,
-                onSelected: (_) => setState(() => _register = false),
               ),
-            ),
-            Expanded(
-              child: ChoiceChip(
-                label: Center(
-                  child: Text(strings.register, textAlign: TextAlign.center),
+              Expanded(
+                child: ChoiceChip(
+                  label: Center(
+                    child: Text(strings.register, textAlign: TextAlign.center),
+                  ),
+                  selected: _register,
+                  onSelected: (_) => setState(() => _register = true),
                 ),
-                selected: _register,
-                onSelected: (_) => setState(() => _register = true),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
         const SizedBox(height: 16),
         TextField(

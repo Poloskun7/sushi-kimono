@@ -468,25 +468,28 @@ class _Options<T extends Enum> extends StatelessWidget {
       spacing: 4,
       children: [
         Text(label, style: Theme.of(context).textTheme.titleSmall),
-        Row(
-          spacing: 8,
-          children: [
-            for (final entry in labels.entries)
-              Expanded(
-                child: ChoiceChip(
-                  label: SizedBox(
-                    width: double.infinity,
-                    child: Text(entry.value, textAlign: TextAlign.center),
-                  ),
-                  selected: value == entry.key,
-                  onSelected: (_) => onChanged(entry.key),
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 4,
-                    vertical: 8,
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            spacing: 8,
+            children: [
+              for (final entry in labels.entries)
+                Expanded(
+                  child: ChoiceChip(
+                    label: SizedBox(
+                      width: double.infinity,
+                      child: Text(entry.value, textAlign: TextAlign.center),
+                    ),
+                    selected: value == entry.key,
+                    onSelected: (_) => onChanged(entry.key),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 4,
+                      vertical: 8,
+                    ),
                   ),
                 ),
-              ),
-          ],
+            ],
+          ),
         ),
       ],
     );
