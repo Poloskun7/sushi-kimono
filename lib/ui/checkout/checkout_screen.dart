@@ -147,20 +147,15 @@ class _CheckoutFormState extends State<_CheckoutForm> {
     final pickedTime = _readyAt;
     final order = _submittedOrder;
     if (order != null) return _OrderConfirmation(order: order);
-    const panelPadding = EdgeInsets.all(10);
 
     return KimonoPage(
       maxWidth: 620,
       children: [
-        Align(
-          alignment: AlignmentDirectional.centerStart,
-          child: TextButton.icon(
-            onPressed: () => context.goNamed('cart'),
-            icon: const Icon(Icons.arrow_back, size: 18),
-            label: Text(strings.cart),
-          ),
+        KimonoPageHeading(
+          title: strings.checkout,
+          backLabel: strings.cart,
+          onBack: () => context.goNamed('cart'),
         ),
-        Text(strings.checkout, style: theme.textTheme.headlineMedium),
         if (cart.isEmpty) ...[
           const SizedBox(height: 24),
           Align(
@@ -179,77 +174,72 @@ class _CheckoutFormState extends State<_CheckoutForm> {
             child: Text(strings.viewMenu),
           ),
         ] else ...[
-          const SizedBox(height: 14),
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            spacing: 10,
-            children: [
-              KimonoPanel(
-                padding: panelPadding,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    _Options(
-                      label: strings.fulfillment,
-                      labels: {
-                        Fulfillment.delivery: strings.delivery,
-                        Fulfillment.pickup: strings.pickup,
-                      },
-                      value: _fulfillment,
-                      onChanged: (value) =>
-                          setState(() => _fulfillment = value),
-                    ),
-                    if (draft.isDelivery) ...[
-                      Text(
-                        strings.deliveryAddress,
-                        style: theme.textTheme.titleSmall,
-                      ),
-                      const SizedBox(height: 6),
-                      Semantics(
-                        key: _addressField,
-                        label: strings.deliveryAddress,
-                        child: TextField(
-                          key: const ValueKey('delivery-address'),
-                          controller: _address,
-                          maxLength: 200,
-                          buildCounter: (
-                            _, {
-                            required currentLength,
-                            required isFocused,
-                            maxLength,
-                          }) => null,
-                          decoration: InputDecoration(
-                            isDense: true,
-                            hintText: strings.addressHint,
-                            errorText:
-                                _errors.contains(CheckoutError.missingAddress)
-                                ? strings.addressRequired
-                                : null,
-                          ),
-                          onChanged: (_) {
-                            if (_errors.contains(
-                              CheckoutError.missingAddress,
-                            )) {
-                              setState(
-                                () => _errors.remove(
-                                  CheckoutError.missingAddress,
-                                ),
-                              );
-                            }
-                          },
-                        ),
-                      ),
-                    ] else
-                      Text(
-                        strings.pickupAddress,
-                        style: theme.textTheme.bodyMedium,
-                      ),
-                  ],
+          const SizedBox(height: 12),
+          KimonoPanel(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: 8,
+              children: [
+                _Options(
+                  label: strings.fulfillment,
+                  labels: {
+                    Fulfillment.delivery: strings.delivery,
+                    Fulfillment.pickup: strings.pickup,
+                  },
+                  value: _fulfillment,
+                  onChanged: (value) => setState(() => _fulfillment = value),
                 ),
-              ),
-              KimonoPanel(
-                padding: panelPadding,
-                child: _Options(
+                if (draft.isDelivery) ...[
+                  Text(
+                    strings.deliveryAddress,
+                    style: theme.textTheme.titleSmall,
+                  ),
+                  Semantics(
+                    key: _addressField,
+                    label: strings.deliveryAddress,
+                    child: TextField(
+                      key: const ValueKey('delivery-address'),
+                      controller: _address,
+                      maxLength: 200,
+                      buildCounter: (
+                        _, {
+                        required currentLength,
+                        required isFocused,
+                        maxLength,
+                      }) => null,
+                      decoration: InputDecoration(
+                        isDense: true,
+                        prefixIcon: const Icon(Icons.location_on_outlined),
+                        hintText: strings.addressHint,
+                        errorText:
+                            _errors.contains(CheckoutError.missingAddress)
+                            ? strings.addressRequired
+                            : null,
+                      ),
+                      onChanged: (_) {
+                        if (_errors.contains(CheckoutError.missingAddress)) {
+                          setState(
+                            () => _errors.remove(CheckoutError.missingAddress),
+                          );
+                        }
+                      },
+                    ),
+                  ),
+                ] else
+                  Text(
+                    strings.pickupAddress,
+                    style: theme.textTheme.bodyMedium,
+                  ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 12),
+          KimonoPanel(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: 8,
+              children: [
+                _Options(
                   label: strings.payment,
                   labels: {
                     for (final option in draft.fulfillment.paymentOptions)
@@ -259,17 +249,16 @@ class _CheckoutFormState extends State<_CheckoutForm> {
                   onChanged: (value) =>
                       setState(() => _payInCash = value == Payment.cash),
                 ),
-              ),
-              KimonoPanel(
-                padding: panelPadding,
-                child: Row(
+                const Divider(height: 1),
+                Row(
                   children: [
                     Expanded(
                       child: Text(
                         strings.cutlery,
-                        style: theme.textTheme.titleMedium,
+                        style: theme.textTheme.titleSmall,
                       ),
                     ),
+                    const SizedBox(width: 8),
                     ItemStepper(
                       quantity: _cutlery,
                       addLabel: strings.moreCutlery,
@@ -281,96 +270,100 @@ class _CheckoutFormState extends State<_CheckoutForm> {
                     ),
                   ],
                 ),
-              ),
-              KimonoPanel(
-                padding: panelPadding,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    _Options(
-                      label: strings.whenReady,
-                      labels: {
-                        ReadyWhen.asap: strings.asap,
-                        ReadyWhen.scheduled: strings.scheduled,
-                      },
-                      value: _readyWhen,
-                      onChanged: (value) => setState(() => _readyWhen = value),
-                    ),
-                    if (_readyWhen == ReadyWhen.scheduled) ...[
-                      OutlinedButton.icon(
-                        key: _timeField,
-                        onPressed: _pickTime,
-                        icon: const Icon(Icons.schedule),
-                        label: Text(
-                          pickedTime == null
-                              ? strings.chooseTime
-                              : orderDateTime(context, pickedTime),
-                        ),
-                      ),
-                      Text(strings.yerevanTime),
-                      if (_errors.contains(CheckoutError.invalidTime))
-                        Text(
-                          strings.invalidTime,
-                          style: TextStyle(color: theme.colorScheme.error),
-                        ),
-                    ],
-                  ],
+                const Divider(height: 1),
+                _Options(
+                  label: strings.whenReady,
+                  labels: {
+                    ReadyWhen.asap: strings.asap,
+                    ReadyWhen.scheduled: strings.scheduled,
+                  },
+                  value: _readyWhen,
+                  onChanged: (value) => setState(() => _readyWhen = value),
                 ),
-              ),
-            ],
-          ),
-          const SizedBox(height: 14),
-          Text(strings.orderNote, style: theme.textTheme.titleSmall),
-          const SizedBox(height: 6),
-          Semantics(
-            label: strings.orderNote,
-            child: TextField(
-              controller: _note,
-              maxLength: CheckoutDraft.noteLimit,
-              maxLengthEnforcement: MaxLengthEnforcement.enforced,
-              minLines: 2,
-              maxLines: 4,
-              decoration: InputDecoration(
-                isDense: true,
-                hintText: strings.noteHint,
-              ),
+                if (_readyWhen == ReadyWhen.scheduled) ...[
+                  OutlinedButton.icon(
+                    key: _timeField,
+                    onPressed: _pickTime,
+                    icon: const Icon(Icons.schedule),
+                    label: Text(
+                      pickedTime == null
+                          ? strings.chooseTime
+                          : orderDateTime(context, pickedTime),
+                    ),
+                  ),
+                  Text(strings.yerevanTime),
+                  if (_errors.contains(CheckoutError.invalidTime))
+                    Text(
+                      strings.invalidTime,
+                      style: TextStyle(color: theme.colorScheme.error),
+                    ),
+                ],
+                const Divider(height: 1),
+                Text(strings.orderNote, style: theme.textTheme.titleSmall),
+                Semantics(
+                  label: strings.orderNote,
+                  child: TextField(
+                    controller: _note,
+                    maxLength: CheckoutDraft.noteLimit,
+                    maxLengthEnforcement: MaxLengthEnforcement.enforced,
+                    minLines: 1,
+                    maxLines: 4,
+                    decoration: InputDecoration(
+                      isDense: true,
+                      hintText: strings.noteHint,
+                    ),
+                  ),
+                ),
+              ],
             ),
           ),
-          _AmountRow(
-            label: strings.foodSubtotal,
-            amount: formatAmd(context, cart.totalAmd),
-          ),
-          if (draft.isDelivery)
-            _AmountRow(
-              label: strings.delivery,
-              amount: formatAmd(context, deliveryFee),
-            ),
           const SizedBox(height: 12),
-          const Divider(height: 1),
-          const SizedBox(height: 12),
-          _AmountRow(
-            label: strings.total,
-            amount: formatAmd(context, cart.totalAmd + deliveryFee),
-            style: theme.textTheme.titleLarge,
-          ),
-          if (draft.isDelivery &&
-              cart.totalAmd < CheckoutDraft.minimumDeliverySubtotalAmd) ...[
-            const SizedBox(height: 6),
-            Text(
-              strings.minimumDeliveryOrder(
-                formatAmd(context, CheckoutDraft.minimumDeliverySubtotalAmd),
-              ),
+          KimonoPanel(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              spacing: 10,
+              children: [
+                _AmountRow(
+                  label: strings.foodSubtotal,
+                  amount: formatAmd(context, cart.totalAmd),
+                ),
+                if (draft.isDelivery)
+                  _AmountRow(
+                    label: strings.delivery,
+                    amount: formatAmd(context, deliveryFee),
+                  ),
+                const Divider(height: 1),
+                _AmountRow(
+                  label: strings.total,
+                  amount: formatAmd(context, cart.totalAmd + deliveryFee),
+                  style: theme.textTheme.titleLarge,
+                ),
+                if (draft.isDelivery &&
+                    cart.totalAmd <
+                        CheckoutDraft.minimumDeliverySubtotalAmd) ...[
+                  Text(
+                    strings.minimumDeliveryOrder(
+                      formatAmd(
+                        context,
+                        CheckoutDraft.minimumDeliverySubtotalAmd,
+                      ),
+                    ),
+                  ),
+                ],
+                FilledButton(
+                  onPressed:
+                      _submitting ||
+                          draft.isDelivery &&
+                              cart.totalAmd <
+                                  CheckoutDraft.minimumDeliverySubtotalAmd
+                      ? null
+                      : _submit,
+                  child: Text(
+                    _submitting ? strings.submitting : strings.placeOrder,
+                  ),
+                ),
+              ],
             ),
-          ],
-          const SizedBox(height: 16),
-          FilledButton(
-            onPressed:
-                _submitting ||
-                    draft.isDelivery &&
-                        cart.totalAmd < CheckoutDraft.minimumDeliverySubtotalAmd
-                ? null
-                : _submit,
-            child: Text(_submitting ? strings.submitting : strings.placeOrder),
           ),
         ],
       ],
@@ -470,28 +463,32 @@ class _Options<T extends Enum> extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 3),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(label, style: Theme.of(context).textTheme.titleMedium),
-          const SizedBox(height: 2),
-          Wrap(
-            spacing: 8,
-            runSpacing: 0,
-            children: [
-              for (final entry in labels.entries)
-                ChoiceChip(
-                  visualDensity: VisualDensity.compact,
-                  label: Text(entry.value),
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: 4,
+      children: [
+        Text(label, style: Theme.of(context).textTheme.titleSmall),
+        Row(
+          spacing: 8,
+          children: [
+            for (final entry in labels.entries)
+              Expanded(
+                child: ChoiceChip(
+                  label: SizedBox(
+                    width: double.infinity,
+                    child: Text(entry.value, textAlign: TextAlign.center),
+                  ),
                   selected: value == entry.key,
                   onSelected: (_) => onChanged(entry.key),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 4,
+                    vertical: 8,
+                  ),
                 ),
-            ],
-          ),
-        ],
-      ),
+              ),
+          ],
+        ),
+      ],
     );
   }
 }

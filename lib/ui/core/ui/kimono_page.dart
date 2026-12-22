@@ -15,7 +15,7 @@ class KimonoPage extends StatelessWidget {
         builder: (context, constraints) => ListView(
           padding: EdgeInsets.fromLTRB(
             constraints.maxWidth <= 620 ? 16 : 24,
-            constraints.maxWidth <= 620 ? 14 : 24,
+            constraints.maxWidth <= 620 ? 12 : 24,
             constraints.maxWidth <= 620 ? 16 : 24,
             24,
           ),
@@ -32,6 +32,39 @@ class KimonoPage extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+class KimonoPageHeading extends StatelessWidget {
+  const KimonoPageHeading({
+    required this.title,
+    this.backLabel,
+    this.onBack,
+    super.key,
+  });
+
+  final String title;
+  final String? backLabel;
+  final VoidCallback? onBack;
+
+  @override
+  Widget build(BuildContext context) {
+    final style = Theme.of(context).textTheme.titleLarge;
+    if (onBack == null) return Text(title, style: style);
+    return Row(
+      children: [
+        IconButton(
+          tooltip: backLabel,
+          onPressed: onBack,
+          icon: const Icon(Icons.arrow_back),
+          color: Theme.of(context).colorScheme.primary,
+        ),
+        Expanded(
+          child: Text(title, style: style, textAlign: TextAlign.center),
+        ),
+        const SizedBox(width: 48),
+      ],
     );
   }
 }

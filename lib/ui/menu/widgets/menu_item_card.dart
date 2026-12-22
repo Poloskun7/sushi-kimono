@@ -34,6 +34,10 @@ class MenuItemCard extends StatelessWidget {
     final colors = theme.colorScheme;
     final compact = MediaQuery.sizeOf(context).width <= 620;
 
+    final titleStyle = theme.textTheme.titleMedium!.copyWith(height: 1.3);
+    final titleHeight =
+        MediaQuery.textScalerOf(context).scale(titleStyle.fontSize!) * 2.6;
+
     return Card(
       margin: EdgeInsets.zero,
       elevation: 0,
@@ -59,15 +63,22 @@ class MenuItemCard extends StatelessWidget {
               ),
             ),
             Padding(
-              padding: EdgeInsets.all(compact ? 9 : 13),
+              padding: EdgeInsets.all(compact ? 10 : 14),
               child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Text(
-                    item.nameFor(language),
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                    style: theme.textTheme.titleMedium,
+                  SizedBox(
+                    height: titleHeight,
+                    child: Text(
+                      item.nameFor(language),
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: titleStyle,
+                      strutStyle: StrutStyle.fromTextStyle(
+                        titleStyle,
+                        forceStrutHeight: true,
+                      ),
+                    ),
                   ),
                   const SizedBox(height: 8),
                   ProductCartControl(item: item),

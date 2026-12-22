@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 class KimonoPanel extends StatelessWidget {
   const KimonoPanel({
     required this.child,
-    this.padding = const EdgeInsets.all(15),
+    this.padding = const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
     super.key,
   });
 
@@ -16,7 +16,7 @@ class KimonoPanel extends StatelessWidget {
     return Material(
       color: colors.surfaceContainer,
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(13),
+        borderRadius: BorderRadius.circular(16),
         side: BorderSide(color: colors.outlineVariant),
       ),
       child: Padding(padding: padding, child: child),
